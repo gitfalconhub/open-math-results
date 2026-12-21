@@ -16,6 +16,7 @@ In [Roland Bacher’s game](https://mathoverflow.net/questions/401753), a move s
 | [UniqueExtension](UniqueExtension.lean) | All positive additions, using the full nonempty-subset predicate. The theorems are `BCert.extension`, `BCert.bounded` and `BCert.no_infinite_extension`. |
 | [ScaleBlock](ScaleBlock.lean) | The predicate agrees by definition with the imported catalogue rules. For every positive d, the only additional multiple of d allowed alongside d, 2d, 12d, 72d is 96d. No later term divisible by 144d is possible. This does not exclude numbers outside the multiples of d. |
 | [Rows](Rows.lean) and [AllSeeds](AllSeeds.lean) | For every finite positive seed, the full test for an added number eventually repeats. An empty period after the threshold forces every good superset to be finite. |
+| [Doubles](Doubles.lean) | At most two doubled pairs per power of two. Sharp for the two-pile conditions alone. |
 | [Consecutive](Consecutive.lean) | For each positive d there is at most one pair of consecutive multiples of d in a good set. Its lower member is the set’s only odd multiple of d. |
 | [PairWindow](PairWindow.lean) and [TwoUnits](TwoUnits.lean) | Arithmetic for two piles, exclusion of three-term arithmetic progressions, and invariance under adding two ones when a one is present. |
 
@@ -26,6 +27,20 @@ In [Roland Bacher’s game](https://mathoverflow.net/questions/401753), a move s
 For a fixed multiset of smaller piles, changing two of those piles goes to a lower-sum core. Subtracting one of them from the extra large pile needs only finitely many preceding outcomes. After combining the periods of the lower cores, two memory windows at the same phase must agree. Induction propagates that agreement forever. A finite intersection gives the test for all subsets containing the extra number.
 
 This formalizes prior work on fixed-pile periodicity by [Toolbloxindex](https://github.com/Toolbloxindex/solved-problems/tree/a4afd5f93a48ce57c1e39af742b454ec777502fb/results/bacher-subtractive-euclid-maximal-triple) and [Yuanhongde Wang’s answer](https://mathoverflow.net/a/518491). The theorem proves existence of a period. The threshold may depend on the entire starting set. A nonempty period provides infinitely many possible **individual** additions, with no guarantee that two will work together.
+
+## A restriction independent of the starting set
+
+Suppose every two distinct elements of a set form a losing position. Fix any positive k. There are at most two odd u for which both ku and 2ku belong to the set. There is at most one such u in each odd residue class modulo four. In particular, taking k to be each power of two bounds the number of starts n ≤ X with both n and 2n present by 2(1 + floor(log₂ X)) for X ≥ 1.
+
+Here is the argument behind [Doubles.lean](Doubles.lean). Given distinct odd starts u and v, absorb their common divisor into k. This preserves equality of residues modulo four in both directions since the divisor is odd. With coprime starts, apply the pair criterion three times.
+
+* For u and v, write av = bu + 1 with a even and b odd, 0 < a < u and 0 < b < v.
+* For u and 2v, write c(2v) = eu + 1 with c odd and c ≤ u. Comparing inverses modulo u gives 2c = a. The other possible lift a + u is odd.
+* For 2u and v, write fv = d(2u) + 1 with d even and d < v. Now 2d = b + v because b is odd.
+
+Thus a is 2 modulo four and b is congruent to −v. If u and v had the same residue then av would be 2 modulo four while bu + 1 would be 0. This contradiction proves the bound.
+
+Lean also checks that {3, 5, 6, 10} passes every pair test, attaining the bound at k = 1. This example only witnesses sharpness for pairs. Deciding whether larger subsets force a stronger restriction requires more information. All three theorems in this file use only standard Lean axioms.
 
 ## The certificate and the independent calculation
 

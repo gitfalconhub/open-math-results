@@ -54,3 +54,6 @@
  pass_ok._native.native_decide.ax_1_1,
  small_ok._native.native_decide.ax_1_1,
  table_valid._native.native_decide.ax_1_1]
+'PairWindow.double_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.at_most_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.sharp_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
