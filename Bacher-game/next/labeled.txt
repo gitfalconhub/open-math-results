@@ -1,0 +1,5 @@
+120: 72 -> 71
+240: 72 -> 71
+240: 240 -> 238
+264: 264 -> 252
+PASS: labeled subsets and all additions through 553.

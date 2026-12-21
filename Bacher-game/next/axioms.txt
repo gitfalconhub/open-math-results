@@ -1,0 +1,56 @@
+'BCert.large_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.move_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.child_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.table_valid' depends on axioms: [propext, Quot.sound, table_valid._native.native_decide.ax_1_1]
+'BCert.extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ large_ok._native.native_decide.ax_1_1,
+ pass_ok._native.native_decide.ax_1_1,
+ small_ok._native.native_decide.ax_1_1,
+ table_valid._native.native_decide.ax_1_1]
+'BCert.no_infinite_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ large_ok._native.native_decide.ax_1_1,
+ pass_ok._native.native_decide.ax_1_1,
+ small_ok._native.native_decide.ax_1_1,
+ table_valid._native.native_decide.ax_1_1]
+'PairWindow.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.half_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherUnits.two_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherGate.incompatible' depends on axioms: [propext, Quot.sound]
+'BacherGate.unique' depends on axioms: [propext, Quot.sound]
+'BacherScaling.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherScaling.scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherTriple.triple_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherTriple.scaled_triple_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherTriple.even_quotient_chain_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherConsecutive.exists_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherConsecutive.lower_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherConsecutive.only_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherConsecutive.unique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.row_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.extension_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.extension_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.extension_periodic_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.window_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.scaled_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ large_ok._native.native_decide.ax_1_1,
+ pass_ok._native.native_decide.ax_1_1,
+ small_ok._native.native_decide.ax_1_1,
+ table_valid._native.native_decide.ax_1_1]
+'BCert.chain_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ large_ok._native.native_decide.ax_1_1,
+ pass_ok._native.native_decide.ax_1_1,
+ small_ok._native.native_decide.ax_1_1,
+ table_valid._native.native_decide.ax_1_1]

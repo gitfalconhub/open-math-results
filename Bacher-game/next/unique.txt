@@ -1,0 +1,7 @@
+Allowed tail for 12 mod 24 [0]
+Allowed tail for 72 mod 144 [4, 12, 16, 56, 68, 100]
+96 all 30 proper tests pass, winning moves []
+120 all 30 proper tests pass, winning moves [(1, 2, 12, 71, 120)]
+240 all 30 proper tests pass, winning moves [(1, 2, 12, 71, 240), (1, 2, 12, 72, 238)]
+264 all 30 proper tests pass, winning moves [(1, 2, 12, 72, 252)]
+PASS: unique extension 96. No hereditary set of six or more contains 1,2,12,72.

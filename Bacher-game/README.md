@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Unique extension and general periodicity](next/README.md)** · The only good addition to {1, 2, 12, 72} is 96. The Lean development also covers every finite starting set and a restriction on consecutive multiples.
+
 Start with a collection of positive integers. On a turn, pick two of them and subtract the smaller from the larger. If they are equal, remove one copy. The player who is left with just one number loses. Bacher asks whether there is an **infinite** set for which the second player wins from **every** nonempty finite subset. The infinite-set question is outside the scope of these results. [Original question](https://mathoverflow.net/questions/401753/a-game-based-on-the-euclidean-algorithm) · [Left to Solve](https://lefttosolve.com/p/mo-401753)
 
 ## Can Bacher’s six numbers grow?
