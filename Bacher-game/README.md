@@ -1,0 +1,28 @@
+# Roland Bacher’s subtraction game
+
+Start with a collection of positive integers. On a turn, pick two of them and subtract the smaller from the larger. If they are equal, remove one copy. The player who is left with just one number loses. Bacher asks whether there is an **infinite** set for which the second player wins from **every** nonempty finite subset. The infinite-set question is outside the scope of these results. [Original question](https://mathoverflow.net/questions/401753/a-game-based-on-the-euclidean-algorithm) · [Left to Solve](https://lefttosolve.com/p/mo-401753)
+
+## Can Bacher’s six numbers grow?
+
+Bacher showed that all 63 nonempty subsets of **1, 2, 4, 8, 16, 32** lose for the player to move. Our computation proves that **every possible seventh positive integer** creates a winning subset. For some choices this appears only when all seven are played together. For example, after adjoining 247,808, the second player wins from every proper nonempty subset, but the first player wins with all seven. The proof records finite bounds on the outcomes of each repeating residue class and checks that the game rules preserve those bounds. [Proof, code and verification](six-set/README.md)
+
+[Exact seven-pile classification](seven-obstruction/README.md) now covers every possible extra number. There is one exceptional choice and six infinite progressions for which only the full set wins. A C++ checker verifies the interval calculation, Python independently checks the smaller game, and Lean proves the scaling and arithmetic steps.
+
+Scaling gives a restriction on an infinite candidate. If it contains $d,2d,4d,8d,16d,32d$, it can contain no **other multiple of $d$**. Indeed, dividing those seven entries by $d$ preserves every move, so the six-number result supplies a winning subset. In particular, a candidate built from powers of two cannot include six consecutive exponents with any larger exponent.
+
+## A complete answer for one class of triples
+
+For a starting position (1,a,b), two odd numbers a,b give a second-player win. Opposite parities give a first-player win. With a,b both even, the outcome is exactly the same as for the two-number game (a,b). The proof covers repetitions in subsequent positions. It also applies to (d,da,db), since scaling all the numbers preserves every move.
+
+As a consequence, all one-, two-, and three-element subsets of the infinite set of powers of two are second-player wins. The same holds for every increasing sequence in which each number is divisible by twice its predecessor. For four numbers the first player can already win. One example is (1,2,128,256), where the only winning move replaces 256 by 255. [Triple classification and proof](triple-classification.md) · [Lean verification using the catalogue’s rules](lean/README.md) · [Independent check of every triple with a,b at most 100](check_examples.py)
+
+## A search for seven numbers
+
+An exhaustive search considered every seven-element subset of the integers from 1 through 600. First we evaluated the legal moves from every two- and three-element position with entries in this range, including repeated entries. Only 1,262 seven-element sets pass every two- and three-element test. Every one of those 1,262 sets has a four- or five-element subset from which the first player wins. Multiplying all entries by the same number preserves the outcome. This reduces the winning examples needed for verification to 298 distinct normalized subsets.
+
+The verifier regenerates the list of 1,262 candidates. For each of the 298 witnesses, it evaluates moves bottom-up in the finite box bounded coordinatewise by that starting position. The sorted tuple decreases coordinatewise under a move when a deletion is recorded as a leading zero. At least one entry strictly decreases, so the table order is valid. The verifier then checks that each candidate contains a scaled witness. It also compares the enumeration at 32 with a separate recursive implementation of the game. This finite result does not cover sets with entries above 600. [Replay script](census/verify.py) · [List of witnesses](census/winning-subsets.txt)
+
+
+Through 120 there are exactly four six-element sets with the required property. Three are scaled copies of Bacher’s example. The fourth is {1,2,4,8,32,80}. For that fourth set, every additional positive integer tested through 1,048,576 creates a winning subset of at most five. A separate search covered all 2,556 pairs of individually eligible additions through 4,096 to {1,2,4,8,16}. [Other six-number sets, limits and verification](other-seeds/README.md)
+
+[The first six-pile obstruction for the 80 seed](other-seeds/first-six-pile-obstruction/README.md) extends this search to 2,239,232 and gives the unique winning move in the obstructing subset.

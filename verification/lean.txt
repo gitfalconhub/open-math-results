@@ -1,0 +1,18 @@
+'BacherExtension.period_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.period_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.infinitely_many' depends on axioms: [propext, Quot.sound]
+'BacherTriple.original_up_to_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherTriple.triple_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherTriple.scaled_triple_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherTriple.even_quotient_chain_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Experiment.excluded_by_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Experiment.example_from_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Experiment.fixed_sieve_has_arbitrarily_large_survivors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GcdHorizon.target_iff_listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos647Powers.excluded_after_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherScaling.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherScaling.scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

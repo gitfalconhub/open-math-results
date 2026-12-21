@@ -1,0 +1,3 @@
+threshold 65536, modulus 6720, core card 3, core rows 593, peak compressed words 2762
+early passing 1023 of 1023; residues excluded 0 of 105; residues all forced P 105 of 105
+Verified initial minimax proofs, all core transitions, every exact prefix word, and every periodic interval.

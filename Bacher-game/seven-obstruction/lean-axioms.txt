@@ -1,0 +1,7 @@
+'BacherScaling.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherScaling.scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.period_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.period_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BacherExtension.infinitely_many' depends on axioms: [propext, Quot.sound]

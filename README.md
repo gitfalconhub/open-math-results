@@ -1,2 +1,26 @@
-# open-math-results
-Partial results and reproducible checks for Erdős #647, ordered partitions, and Bacher’s subtraction game.
+# Partial results on three mathematics problems
+
+Reproducible work by [gitfalconhub](https://github.com/gitfalconhub) using OpenAI Codex. Each section separates the mathematical claim from the checks supporting it. None of the three entries here claims a complete solution to its original question or a platform award.
+
+| Question | What the work establishes | Where to check |
+|---|---|---|
+| [Bacher’s game](https://mathoverflow.net/questions/401753) | Start with 1, 2, 4, 8, 16, 32. Exactly one exceptional addition and six infinite progressions produce a first-player win **only** when all seven numbers are played together. | [Exact classification](Bacher-game/seven-obstruction/README.md) · [Triple theorem and finite searches](Bacher-game/README.md) |
+| [Erdős–Selfridge #647](https://www.erdosproblems.com/647) | Excludes two disjoint intervals of 10 billion and 100 trillion integers, several infinite families and a separate sparse progression of two billion candidates. | [Intervals and certificates](Erdos-647/README.md) · [Further work and limitations](Erdos-647/second-investigation/README.md) |
+| [Ordered partitions](https://mathoverflow.net/questions/515645) | A written argument for failure of normalized matching between consecutive levels through about 11.76% of the levels for sufficiently large sizes. The Sperner question is separate. | [Proof and rational checks](Ordered-partitions/README.md) |
+
+## Verification
+
+- **Lean 4.33.1** checks the game through triples, scaling, arithmetic consequences of the seven-pile formula, and four files of Erdős lemmas. The [axiom reports](verification/lean.txt) identify the individual declarations. Each project describes its pinned imports.
+- **Computer-assisted results** use exact integer programs. In particular the [C++ checker](Bacher-game/seven-obstruction/verify.cpp) establishes the interval bounds for 22,338 game cores. [A separate Python implementation](Bacher-game/seven-obstruction/check_halves.py) verifies the decisions in all four ambiguous classes. Lean does not check the large computation.
+- **Written arguments** include asymptotic estimates and comparisons with the literature. Finite checks support specific steps. They do not verify the full arguments.
+
+[Replay guide and checks](verification/README.md) · [Public GitHub releases for related projects](#related-releases)
+
+## Related releases
+
+- [Wang’s Remark 4](https://github.com/gitfalconhub/wang-hamming-sorting/releases/tag/v2.0.0) covers all cutoffs in the fixed-weight comparison. [The earlier special case](https://github.com/gitfalconhub/wang-hamming-n-minus-8) is also public.
+- [Frog hopping](https://github.com/gitfalconhub/frog-hopping-proof/releases/tag/v1.0.0) treats the population and destination as independent parameters.
+
+## Attribution
+
+The linked questions, prior results, statements and dependencies belong to their respective authors. Source-specific credits appear beside each argument. Codex assisted with research, derivations, implementation and checks. No priority claim is made. The upstream Lean definitions in [Bacher-game/lean](Bacher-game/lean) carry their original Apache 2.0 license and notice. No blanket reuse license is granted here.

@@ -1,0 +1,6 @@
+Five-pile seed: 1036 cores, 113 classes, 10 exceptions including x = 32
+329024 half-residues [3232, 6592] pass bits [0, 0]
+1437824 half-residues [6592, 3232] pass bits [0, 0]
+1888064 half-residues [3232, 6592] pass bits [0, 0]
+1954688 half-residues [2944, 6304] pass bits [1, 1]
+PASS

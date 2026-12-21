@@ -1,0 +1,49 @@
+22338 core rows, 290923 small game positions
+  x=896 N core mask=47 size=6
+  x=896 N core mask=55 size=6
+  x=896 N core mask=59 size=6
+  x=896 N core mask=61 size=6
+  x=896 N core mask=63 size=7
+all proper subsets P at x=247808
+all proper subsets P at x=1382656
+all proper subsets P at x=1469056
+all proper subsets P at x=1490176
+all proper subsets P at x=1772416
+all proper subsets P at x=1954688
+all proper subsets P at x=2080640
+all proper subsets P at x=4265536
+all proper subsets P at x=4351936
+all proper subsets P at x=4373056
+all proper subsets P at x=4655296
+all proper subsets P at x=4837568
+all proper subsets P at x=4963520
+all proper subsets P at x=7148416
+all proper subsets P at x=7234816
+all proper subsets P at x=7255936
+all proper subsets P at x=7538176
+all proper subsets P at x=7720448
+all proper subsets P at x=7846400
+all proper subsets P at x=10031296
+all proper subsets P at x=10117696
+all proper subsets P at x=10138816
+all proper subsets P at x=10421056
+all proper subsets P at x=10603328
+all proper subsets P at x=10729280
+all proper subsets P at x=12914176
+all proper subsets P at x=13000576
+all proper subsets P at x=13021696
+all proper subsets P at x=13303936
+all proper subsets P at x=13486208
+all proper subsets P at x=13612160
+all proper subsets P at x=15797056
+all proper subsets P at x=15883456
+all proper subsets P at x=15904576
+all proper subsets P at x=16186816
+all proper subsets P at x=16369088
+all proper subsets P at x=16495040
+passing through size 2 : 262144 multiples of 64 <= 16777216
+passing through size 3 : 262144 multiples of 64 <= 16777216
+passing through size 4 : 262144 multiples of 64 <= 16777216
+passing through size 5 : 7125 multiples of 64 <= 16777216
+passing through size 6 : 37 multiples of 64 <= 16777216
+passing through size 7 : 0 multiples of 64 <= 16777216

@@ -1,0 +1,19 @@
+# An exact triple classification for Bacher's subtraction game
+
+Call a position losing if its next player loses under optimal play. Let $d,a,b$ be positive integers. Multiplying all entries by a positive constant gives an isomorphism of the entire move graph, including equal-pile deletions. It therefore suffices to classify the triple $1,a,b$ to obtain the result for $(d,da,db)$.
+
+| Parities of $a,b$ | Outcome of $(1,a,b)$ |
+|---|---|
+| Odd, odd | Losing |
+| Odd, even | Winning |
+| Even, even | Exactly the outcome of the two-pile position $(a,b)$ |
+
+**Proof.** The two-pile position $(1,z)$ has a unique play of exactly $z$ moves, counting its last deletion, so it is losing precisely for even $z$. Now use strong induction on $a+b$. If both additional entries are odd, an unequal subtraction leaves a triple with one even and one odd additional entry, keeping an occurrence of 1. An equal subtraction leaves a pair $(1,z)$ with $z$ odd. Every option is winning. This includes repeated entries and the base $(1,1,1)$. If the parities differ, subtract the distinguished 1 from the even entry. The resulting positive entry is odd, and induction says the option is losing.
+
+If both additional entries are even, every move involving the distinguished 1 leaves mixed parity and is winning. A move between the even entries reduces the pair by its unique legal move. If they were unequal, the resulting triple again has two even companions, so induction identifies its outcome with that of the resulting pair. If they were equal, the resulting two-pile position $(1,a)$ is losing, matching the singleton left from the original pair. Thus the triple and pair have the same outcome.
+
+**Infinite family.** Suppose $s_1<s_2<\cdots$ are positive integers and $2s_i\mid s_{i+1}$ for every $i$. Every singleton is losing. In a pair $(s_i,s_j)$, division by $s_i$ gives $(1,q)$ with $q$ even. For a triple $s_i<s_j<s_k$, divide by $s_i$. The remaining companions are both even, and their ratio is an even integer, so their pair is losing. The classification proves that **every subset of one, two, or three elements loses**. Thus a universal obstruction confined to three-element subsets cannot settle the original problem.
+
+**Four elements can change the outcome.** The powers of two $(1,2,128,256)$ give a first-player win. Its unique winning move replaces 256 by 255. All its proper nonempty subsets lose by the theorem. A smaller example for general even-ratio divisibility chains is $(1,2,72,144)$, with 144 replaced by 143. Two independent exact solvers reproduced both examples. One enumerates multiset moves from the actual rules; the other retains one pile of size 1 and fills empty companion slots with zeros, in increasing coordinate order. Exhaustive searches over $x\le64,y\le256,z\le1024$ inspected 12,896,065 ordered companion states and found 174 first-player wins among 1,606 even-quotient chains $(1,x,y,z)$. These caps encompass every normalized four-chain with $z\le144$. The smallest maximum for a failure in such chains is 144. Testing only powers of two, every normalized four-tuple with maximum below 256 is covered by the same bounds.
+
+Bacher's post gives a five-pile failure with maximum 64. Toolbloxindex gives a separate general periodicity theorem and a maximal three-element seed. The literature on standard Euclid and 3-Euclid permits arbitrary multiples in a move and changes the game. The sources surveyed do not establish historical novelty of the classification. Whether there is an infinite set whose finite subsets of *every* size lose remains open. [Original question](https://mathoverflow.net/questions/401753/a-game-based-on-the-euclidean-algorithm) · [Toolbloxindex](https://github.com/Toolbloxindex/solved-problems/tree/a4afd5f93a48ce57c1e39af742b454ec777502fb/results/bacher-subtractive-euclid-maximal-triple) · [Published 3-Euclid variants](https://onlinelibrary.wiley.com/doi/10.1155/2012/406250)

@@ -1,0 +1,30 @@
+threshold 4194304, modulus 2882880, core rows 22338, peak compressed words 104996084
+prefix exception 160 actual 1
+prefix exception 224 actual 1
+prefix exception 256 actual 1
+prefix exception 288 actual 1
+prefix exception 320 actual 1
+prefix exception 352 actual 1
+prefix exception 384 actual 1
+prefix exception 448 actual 1
+prefix exception 608 actual 0
+early 247808
+early 1382656
+early 1469056
+early 1490176
+early 1772416
+early 1954688
+early 2080640
+progression 1382656
+residue 1437824 scaled possibilities 0 0
+progression 1469056
+progression 1490176
+progression 1772416
+residue 1888064 scaled possibilities 0 0
+residue 1954688 scaled possibilities 1 1
+progression 1954688
+progression 2080640
+residue 329024 scaled possibilities 0 0
+first five: 113 eventual classes modulo 6720, 9 exceptions
+proper tests: 7 early, 5 forced + 4 undecided -> 6 classes
+PASS: every distinct extension fails, all proper-subset survivors classified.

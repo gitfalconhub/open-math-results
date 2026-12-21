@@ -1,0 +1,16 @@
+{
+  "indices": 2000000000,
+  "sieve_survivors": 2450863,
+  "factorized_finalists": 25,
+  "first_violation_finalists": {
+    "7": 18,
+    "10": 6,
+    "12": 1
+  },
+  "prime_certificates": 1205,
+  "deepest_finalists": [
+    3758544832412569575997062842400
+  ],
+  "deepest_prefix_across_population": 11,
+  "unresolved": 0
+}

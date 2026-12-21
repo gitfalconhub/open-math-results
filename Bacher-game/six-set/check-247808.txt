@@ -1,0 +1,10 @@
+22338 core rows, 290923 small game positions
+full position has P follower with core 1 2 4 8 12 32 and x=247808
+  x=247808 N core mask=63 size=7
+all proper subsets P at x=247808
+passing through size 2 : 3872 multiples of 64 <= 247808
+passing through size 3 : 3872 multiples of 64 <= 247808
+passing through size 4 : 3872 multiples of 64 <= 247808
+passing through size 5 : 106 multiples of 64 <= 247808
+passing through size 6 : 1 multiples of 64 <= 247808
+passing through size 7 : 0 multiples of 64 <= 247808
