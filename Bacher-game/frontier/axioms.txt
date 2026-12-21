@@ -1,0 +1,80 @@
+'PairWindow.even_ratio_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.ratio_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.ratio_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.unit_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.lift_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.fixed_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.scaled_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.cross_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.infinite_unit_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.infinite_ratio_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.common_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.necessary_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.build_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.prime_extension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.prime_classes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.sharp_unit_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.prime_class_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.prime_class_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.prime_ratio_class_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.diagonal_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.odd_start_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.odd_start_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Two.options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Two.row_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Two.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Two.pair_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Two.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Two.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Two.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Four.verified' depends on axioms: [propext, Quot.sound, verified._native.native_decide.ax_1_1]
+'BCert.Four.exclusions' depends on axioms: [propext, Quot.sound, exclusions._native.native_decide.ax_1_1]
+'BCert.Four.first' depends on axioms: [propext, Quot.sound, first._native.native_decide.ax_1_1]
+'BCert.Four.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ exclusions._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Four.progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ first._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Four.prime_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ first._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Four.least_partner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ exclusions._native.native_decide.ax_1_1,
+ first._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Strategy.node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Strategy.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Strategy.doubled_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Four.column' depends on axioms: [propext, Quot.sound, column._native.native_decide.ax_1_1]
+'BCert.Four.blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ first._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Four.exact_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ column._native.native_decide.ax_1_1,
+ first._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.DoublePeriod.triple_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.DoublePeriod.triple_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.DoublePeriod.allows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.DoublePeriod.pure_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.DoublePeriod.first_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.DoublePeriod.period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Four.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.common_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.common_factor_of_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]

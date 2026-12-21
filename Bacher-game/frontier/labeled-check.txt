@@ -1,0 +1,6 @@
+19 38 73 146 all 15 pass. Nonempty states 8484839
+17 34 79 158 all 15 pass. Nonempty states 8013599
+23 46 97 194 all 15 pass. Nonempty states 21556079
+(1,3,5) P, (1,2,6,10) N, (1,2,6,9) P
+Triple checks 856650
+Odd third exclusions 525504, progression checks 3

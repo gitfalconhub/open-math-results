@@ -2,6 +2,8 @@
 
 Write P for losing for the player about to move, N for winning. In [Bacher's game](https://mathoverflow.net/questions/401753) there is a general [eventual periodicity argument for fixed piles](https://mathoverflow.net/a/518491). Here is a direct bound for a particular infinite family. This is a written proof with a separate finite verifier.
 
+Ho2ru’s earlier notes 2625693 and 2625764 on the [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=mo-401753) give related four-pile families and the overlapping eventual classification for $(1,2,e,n)$ from $n=2e^2+14e+3$. This note gives a separate written argument, with the smaller sufficient threshold $5i^2+9i-4$ for $e=2i$ or $2i+1$, and a count across rows. It makes no claim of first discovery of the eventual law. The unique-extension Lean certificate uses its own checked table.
+
 **Claim.** Let $i\ge1$ and $a\in\{2i,2i+1\}$. For $\lfloor b/2\rfloor\ge T_i=(5i^2+9i-4)/2$, the outcome of $(1,2,a,b)$ repeats with period $4i$ (possibly a multiple of its least period).
 
 ## Two auxiliary rules

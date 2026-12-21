@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, new results](Bacher-game/frontier/README.md)** · Every good set containing 2 eventually consists of multiples of 4. The [sharp doubled-pair example](Bacher-game/frontier/sharp-double.md) and [a divisibility-chain obstruction](Bacher-game/ratio424/README.md) use the full game rules. The [density estimates](Bacher-game/density/README.md) are written proofs.
+
 **[Bacher update](Bacher-game/next/README.md)** · Lean verifies the unique extension of {1, 2, 12, 72}, eventual periodicity for every finite seed and restrictions on consecutive multiples. The [audit](Bacher-game/next/axioms.txt) records the four compiler-backed checks used for the specific example.
 
 Reproducible work by [gitfalconhub](https://github.com/gitfalconhub) using OpenAI Codex. Each section separates the mathematical claim from the checks supporting it. None of the three entries here claims a complete solution to its original question or a platform award.

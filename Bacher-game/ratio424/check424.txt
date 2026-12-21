@@ -1,0 +1,6 @@
+22846209 positions, 124 repeated 24-entry windows, 3504 passing additions in [1,111433]
+pair 48, 96
+pair 48, 288
+pair 96, 240
+pair 192, 528
+27099814 positions, 55 pairs, 4 edges, 0 triangles

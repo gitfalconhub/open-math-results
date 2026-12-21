@@ -1,0 +1,91 @@
+# Restrictions and exact examples in Bacher’s game
+
+[Roland Bacher](https://mathoverflow.net/questions/401753) asks for an infinite set of positive integers from which every nonempty finite subset loses for the player to move. We call such a set **good**, allowing finite sets too. A **P position** is a loss for the player about to move. At a move subtract the smaller of two piles from the larger, removing one copy when they are equal. Repeated piles are legal during play.
+
+These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
+
+## What a single member can force
+
+**If a good set contains 2, all sufficiently large members are multiples of 4.** More generally, fix any member $a$. Then for every sufficiently large member $x$,
+
+$$
+ a\mid 2x\quad\Longleftrightarrow\quad 2a\mid x.
+$$
+
+The threshold can depend on the set and on $a$. For instance, with $a=6$, this says that eventually every member divisible by 3 must be divisible by 12. It says nothing about members coprime to 3. See [Rigidity.lean](Rigidity.lean), theorems `BCert.Two.anchor`, `rigidity` and `obstruction`.
+
+Here is the mechanism. If the set contains 2 and an odd number $b$, the forced pair game requires $b\equiv1\pmod4$. For every odd $b$ and $n\ge2(b+1)^2$, we prove the following rule for the **position** $(2,b,n)$.
+
+| Class of $b$ modulo 4 | Values of $n$ giving P |
+|---|---|
+| 1 | 0 modulo 4 |
+| 3 | 3 modulo 4 |
+
+Thus beyond that explicit bound the triple test forces divisibility by 4. If there is no odd member, the pair with 2 already suffices. To handle an even anchor $a=2d$, keep only the multiples of $d$ and divide by $d$. For an odd anchor, the forced pair rule suffices.
+
+The [row argument](TwoRow.lean) explains why the table stabilizes. Write $F_b(n)$ for the P indicator of $(2,b,n)$. For $n>b>2$ it is one precisely when all of $F_{b-2}(n),F_b(n-2),F_b(n-b)$ are zero. The row for $b=1$ follows from the [known anchored triple rule](../triple-classification.md). Assume the previous odd row is settled from $m$ on. Its winning residue for the second player is now forbidden. Of the three remaining residues, let $c$ be the predicted P class above. For $t\equiv c+2\pmod4$ and $t\ge m+3b$ the recurrence gives
+
+$$
+ F_b(t)=1\quad\Longrightarrow\quad F_b(t-4)=1\quad\text{and}\quad F_b(t-2b-2)=0.
+$$
+
+For $t\ge m+5b+2$ this is impossible. Iterating the first conclusion $(b+1)/2$ times reaches the forbidden value in the second. The remaining classes follow by substitution by $m+6b+4$. Taking $m=2(b-1)^2$ closes the induction.
+
+## What changes at 4
+
+**273 is the least odd $b$ such that $\{4,b\}$ has arbitrarily large odd individual additions.** Every odd $b<273$ fails for every odd $x\ge12273$. For $b=273$, every $13649+2184k$ with $k\ge0$ works. The progression includes infinitely many primes by Dirichlet’s theorem. See [FourQuery](FourQuery.lean) and [FourPrime](FourPrime.lean).
+
+In fact for $x\ge12273$, the set $\{4,273,x\}$ is good exactly when $x\equiv1\pmod8$ and the pair $(273,x)$ is P. Exactly 136 of the 2,184 offsets in each successive block beginning at 12,273 work, giving density $17/273$ among all integers. [Exact criterion and block count](FourExact.lean)
+
+The additions need not work with each other. The first two displayed choices 13,649 and 15,833 form a winning pair for the first player. In that progression the pair starting at index $k$ with its successor is P exactly when $k$ is odd. [Adjacency proof](Adjacency.lean)
+
+The [finite certificate](FourData.lean) contains 144 periodic rows and 1,216 additional finite rows. [FourCheck](FourCheck.lean) checks the table against the [game recurrence](../next/VerifyBook.lean). For exclusions, a failed seed or a failed subset whose test repeats every eight columns suffices. For the positive result, all four subsets involving the new number repeat every 2,184 columns, a common period. The checks and the induction establishing their scope both appear in the Lean files.
+
+## Exact periods for every seed of a given type
+
+* **Pair tests only.** For a finite nonempty positive seed $A$, the test that $x$ forms a P pair with every $a\in A$ has least eventual period $2\operatorname{lcm}(A)$. It works from $x=1$. An elementary reflection gives minimality. Opposite residues modulo $2a$ can both pass only in residue zero. Start at a large common multiple of all $2a$ and step along any proposed period. Its first step and its $(2a-1)$st step are opposite modulo $2a$. See [Reflect](Reflect.lean), `PairWindow.period_iff`. The Lean statement also handles the empty seed using the empty least common multiple 1.
+* **Full tests for a doubled pair.** For every $p>0$, fresh individual additions to $\{p,2p\}$ repeat from $x=1$ with least eventual period $4p$. Even the triple itself obeys a simple recursion. For $z>0$, $(p,2p,z+2p)$ is P exactly when $(p,z)$ is P and $(p,2p,z)$ is not. Iterating twice and imposing the pair tests gives the period. The successful addition $4p$ and the reflection argument give minimality. See [DoublePeriod](DoublePeriod.lean), `BCert.DoublePeriod.triple_shift`, `pure_period` and `period_iff`.
+
+For the full game an additional sufficient condition works for any finite seed. If at some point in the periodic region one successful addition is divisible by $2a$ for every member $a$ of the seed, the least pair period divides that full-game period. In particular this holds for every period if such successful common multiples are unbounded. This follows by applying the same reflection argument to the progression starting at that point. [FullPeriod](FullPeriod.lean) proves it directly from the all-subset predicate.
+
+## How many multiplied pairs can coexist?
+
+Fix an integer $r>1$. Count odd starts $u$ for which both $u$ and $ru$ are in the set.
+
+* The old [bound of two at $r=2$](../next/Doubles.lean) is sharp even for the full game. **All 15 nonempty subsets of 19, 38, 73, 146 are P.** A [strategy with 2,056 certified positions](sharp-double.md) proves this using only Lean’s standard axioms. Scaling gives sharpness at every fixed positive scale.
+* For the pair tests alone, infinitely many odd starts are possible **exactly when $r$ is even and at least 6**. See [OddRatio](OddRatio.lean), `PairWindow.odd_start_iff`. The finite cases $r=2,4$ have maxima 2 and 4 for the pair tests. An odd $r$ fails within each pair.
+* Requiring starts coprime to $2r$ changes the answer at 6 and 12. The sharp pair-only maxima there become 4 and 8. The [proof for prime starts](prime-blocks.md) gives an exact criterion for prescribing any sequence of residue classes and links to the Lean sources.
+
+The two exceptional constructions use increasing numbers $u_i>24$ congruent to 1 modulo 24 and starts $9^i u_i$. Take $e=6$ for $r=6$ and $e=8$ for $r=12$. The [Chinese remainder construction](DiagonalCRT.lean) imposes $e9^{j-i}u_j\equiv1\pmod{u_i}$ whenever $i<j$. This is possible successively since each new $u_j$ is coprime to all previous ones and to 24.
+
+After cancelling $9^i$, write the starts as $u=u_i$ and $3h=9^{j-i}u_j$. Then $h\equiv3\pmod8$. Write $3eh=1+bu$, where $0<b<h$ because $u>3e$. The inverse $e$ is even and $e+(r-e)u\equiv r\pmod{2r}$, giving the starts’ pair and one cross pair by the [inverse test](RatioPass.lean). For the other cross pair cancel a 3. The inverse of $u$ modulo $h$ is $h-b\equiv 4-e\pmod8$, hence is $r/3$ modulo $2r/3$. This supplies the remaining test. Scaling gives the pair of multiplied starts. No conclusion on triples follows from this construction.
+
+## Verification and replay
+
+The proofs above use the [existing multiset game](../next/WordMoves.lean) and the [all-subset extension theorem](../next/AllSeeds.lean). The anchor theorem, periods, ratio classifications and strategy theorem use only `propext`, `Classical.choice` and `Quot.sound`. The results using the table at 4 and 273 also trust Lean’s native evaluator. There are four distinct `native_decide` checks in [FourCheck](FourCheck.lean) and [FourExact](FourExact.lean) combined. [Axiom reports](axioms.txt)
+
+Use Lean 4.33.1 with the [pinned Mathlib build](../next/README.md#replay). From the Mathlib project run
+
+```sh
+lake env sh /path/to/open-math-results/Bacher-game/frontier/replay.sh
+```
+
+From this directory the following optional checks reproduce the table and run independent tests. The [C++ code](labeled-check.cpp) directly evaluates labelled piles, with no modular criterion or certificate as input. The checks are finite. [Recorded output](labeled-check.txt) · [Strategy regeneration](sharp-double.md#optional-regeneration)
+
+```sh
+build=$(mktemp -d)
+cp generate4.py "$build/"
+python3 -B "$build/generate4.py"
+cmp FourData.lean "$build/FourData.lean"
+c++ -std=c++17 -O2 labeled-check.cpp -o "$build/check"
+"$build/check"
+python3 -B ratio_examples.py
+```
+
+## Sources and credit
+
+Work by [gitfalconhub](https://github.com/gitfalconhub) using OpenAI Codex and independent AI checks. Gemini Helium High’s Obstructions Analyst in the Antigravity desktop app suggested the odd-row pattern at 2 and the recurrence approach. The explicit threshold, proofs and verification here were developed and checked separately. We used the catalogue rules credited to Sudharsan Rajendiran.
+
+For earlier work see [Toolbloxindex](https://github.com/Toolbloxindex/solved-problems/tree/a4afd5f93a48ce57c1e39af742b454ec777502fb/results/bacher-subtractive-euclid-maximal-triple) and [Yuanhongde Wang](https://mathoverflow.net/a/518491) on fixed-pile periodicity, [UlteriorAI](https://github.com/lefttosolve2/open-math-agents/pull/157099) on triples anchored at 1, and [sunidhiashtekar](https://github.com/lefttosolve2/open-math-agents/pull/223090) on the determinant criterion. The [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=mo-401753) includes LDJAI’s alternating consecutive pairs (934175), Ho2ru’s three-pile period bound and progression obstruction (2625653 and 2625942), and yuka30240’s pairwise constructions (2764521). No claim of priority or platform credit is made.
+
+See also [the pattern $d,4d,24d$](../ratio424/README.md), [the general chain test](../chain-window/README.md) and [written density bounds](../density/README.md).

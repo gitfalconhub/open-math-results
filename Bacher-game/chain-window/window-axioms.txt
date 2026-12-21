@@ -1,0 +1,4 @@
+'BCert.Tower.geometric' depends on axioms: [propext, Quot.sound]
+'BCert.Tower.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Tower.all_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Tower.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[General restrictions and sharp examples](frontier/README.md)** · Lean proofs for every positive anchor, the least odd partner of 4 admitting arbitrarily large odd additions, and a sharp example for doubled pairs. [Three numbers that stop a divisibility chain](ratio424/README.md) · [Chain test for every finite seed](chain-window/README.md) · [Written density estimates](density/README.md)
+
 **[Unique extension and general periodicity](next/README.md)** · The only good addition to {1, 2, 12, 72} is 96. The Lean development also covers every finite starting set and a restriction on consecutive multiples.
 
 Start with a collection of positive integers. On a turn, pick two of them and subtract the smaller from the larger. If they are equal, remove one copy. The player who is left with just one number loses. Bacher asks whether there is an **infinite** set for which the second player wins from **every** nonempty finite subset. The infinite-set question is outside the scope of these results. [Original question](https://mathoverflow.net/questions/401753/a-game-based-on-the-euclidean-algorithm) · [Left to Solve](https://lefttosolve.com/p/mo-401753)
@@ -7,6 +9,8 @@ Start with a collection of positive integers. On a turn, pick two of them and su
 ## Can Bacher’s six numbers grow?
 
 Bacher showed that all 63 nonempty subsets of **1, 2, 4, 8, 16, 32** lose for the player to move. Our computation proves that **every possible seventh positive integer** creates a winning subset. For some choices this appears only when all seven are played together. For example, after adjoining 247,808, the second player wins from every proper nonempty subset, but the first player wins with all seven. The proof records finite bounds on the outcomes of each repeating residue class and checks that the game rules preserve those bounds. [Proof, code and verification](six-set/README.md)
+
+Earlier work on the [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=mo-401753) includes snowmanonice’s proof of maximality of the six powers of two (2072171) and LDJAI’s exact test for {1,2,4,8}, the winning move for {1,2,128,256} and the progression obstruction (932505 and 934175). The classification below identifies when an added seventh number first fails at the full seven-pile test.
 
 [Exact seven-pile classification](seven-obstruction/README.md) now covers every possible extra number. There is one exceptional choice and six infinite progressions for which only the full set wins. A C++ checker verifies the interval calculation, Python independently checks the smaller game, and Lean proves the scaling and arithmetic steps.
 

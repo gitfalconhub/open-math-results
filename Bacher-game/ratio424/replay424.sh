@@ -1,0 +1,17 @@
+#!/bin/sh
+# Run with lake env sh /absolute/path/to/ratio424/replay424.sh
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+build=$(mktemp -d)
+export LEAN_PATH="$build${LEAN_PATH:+:$LEAN_PATH}"
+export LEAN_NUM_THREADS=1
+cd "$here"
+for m in WordMoves VerifyBook Table TableProof UniqueExtension Scaling RatioTable RatioProof RatioQuery GraphTable GraphProof GraphQuery
+do
+    case "$m" in
+        Scaling) src="../seven-obstruction/$m.lean" ;;
+        Ratio*|Graph*) src="$m.lean" ;;
+        *) src="../next/$m.lean" ;;
+    esac
+    lean -j1 -DwarningAsError=true -o "$build/$m.olean" "$src"
+done

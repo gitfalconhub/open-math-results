@@ -6,6 +6,8 @@ In [Roland Bacher’s game](https://mathoverflow.net/questions/401753), a move s
 
 [Lean theorem](UniqueExtension.lean) · [Axiom audit](axioms.txt) · [Reproduction guide](#replay) · [General finite sets](AllSeeds.lean)
 
+On the [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=mo-401753), Ho2ru gave four-pile families in note 2625693 and the eventual law for (1,2,e,n) in 2625764. The latter already excludes positive even-multiple continuations at e = 72. The certificate here determines every positive addition to {1,2,12,72}, including 96. LDJAI’s notes 932505 and 934175 give the progression obstruction and density-zero consequence. See also [the later results for general anchors](../frontier/README.md).
+
 ## What is verified
 
 | File | Precise scope |
@@ -16,7 +18,7 @@ In [Roland Bacher’s game](https://mathoverflow.net/questions/401753), a move s
 | [UniqueExtension](UniqueExtension.lean) | All positive additions, using the full nonempty-subset predicate. The theorems are `BCert.extension`, `BCert.bounded` and `BCert.no_infinite_extension`. |
 | [ScaleBlock](ScaleBlock.lean) | The predicate agrees by definition with the imported catalogue rules. For every positive d, the only additional multiple of d allowed alongside d, 2d, 12d, 72d is 96d. No later term divisible by 144d is possible. This does not exclude numbers outside the multiples of d. |
 | [Rows](Rows.lean) and [AllSeeds](AllSeeds.lean) | For every finite positive seed, the full test for an added number eventually repeats. An empty period after the threshold forces every good superset to be finite. |
-| [Doubles](Doubles.lean) | At most two doubled pairs per power of two. Sharp for the two-pile conditions alone. |
+| [Doubles](Doubles.lean) | At most two doubled pairs per power of two. The later [strategy proof](../frontier/sharp-double.md) establishes sharpness under all subset tests. |
 | [Consecutive](Consecutive.lean) | For each positive d there is at most one pair of consecutive multiples of d in a good set. Its lower member is the set’s only odd multiple of d. |
 | [PairWindow](PairWindow.lean) and [TwoUnits](TwoUnits.lean) | Arithmetic for two piles, exclusion of three-term arithmetic progressions, and invariance under adding two ones when a one is present. |
 
@@ -40,7 +42,7 @@ Here is the argument behind [Doubles.lean](Doubles.lean). Given distinct odd sta
 
 Thus a is 2 modulo four and b is congruent to −v. If u and v had the same residue then av would be 2 modulo four while bu + 1 would be 0. This contradiction proves the bound.
 
-Lean also checks that {3, 5, 6, 10} passes every pair test, attaining the bound at k = 1. This example only witnesses sharpness for pairs. Deciding whether larger subsets force a stronger restriction requires more information. All three theorems in this file use only standard Lean axioms.
+Lean also checks that {3, 5, 6, 10} passes every pair test, attaining the bound at k = 1. This example only witnesses sharpness for pairs. The [later example 19, 38, 73, 146](../frontier/sharp-double.md) attains the same bound with all 15 nonempty subsets. All three theorems in this file use only standard Lean axioms.
 
 ## The certificate and the independent calculation
 

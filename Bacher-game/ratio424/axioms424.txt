@@ -1,0 +1,88 @@
+'BCert.Ratio424.verified' depends on axioms: [propext, Quot.sound, verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.initial' depends on axioms: [propext, Quot.sound, initial._native.native_decide.ax_1_1]
+'BCert.Ratio424.readyAll' depends on axioms: [propext, Quot.sound, readyAll._native.native_decide.ax_1_1]
+'BCert.Ratio424.block' depends on axioms: [propext, Quot.sound, block._native.native_decide.ax_1_1]
+'BCert.Ratio424.repeated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.multiple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.goodScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Ratio424.scaled_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.strongShape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.no_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.graph_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ graph_valid._native.native_decide.ax_1_1]
+'BCert.Ratio424.graph_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ graph_check._native.native_decide.ax_1_1]
+'BCert.Ratio424.sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ graph_valid._native.native_decide.ax_1_1,
+ sharpCheck._native.native_decide.ax_1_1]
+'BCert.Ratio424.no_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ graph_check._native.native_decide.ax_1_1,
+ graph_valid._native.native_decide.ax_1_1]
+'BCert.Ratio424.index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
+'BCert.Ratio424.two_more' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ block._native.native_decide.ax_1_1,
+ graph_check._native.native_decide.ax_1_1,
+ graph_valid._native.native_decide.ax_1_1,
+ initial._native.native_decide.ax_1_1,
+ readyAll._native.native_decide.ax_1_1,
+ verified._native.native_decide.ax_1_1]
