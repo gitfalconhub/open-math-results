@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, uniform bounds](Bacher-game/frontier/dilations.md)** · A single calculation bounds the repeating test under every rescaling of a finite seed. For pairs of the form $p,6p$, [the optimal common period multiplier is 192](Bacher-game/frontier/period-families.md). If infinitely many numbers work individually, their [pair outcomes can realize any countable graph](Bacher-game/frontier/pair-universality.md).
+
 **[Bacher’s game, new results](Bacher-game/frontier/README.md)** · Every good set containing 2 eventually consists of multiples of 4. The [sharp doubled-pair example](Bacher-game/frontier/sharp-double.md) and [a divisibility-chain obstruction](Bacher-game/ratio424/README.md) use the full game rules. The [density estimates](Bacher-game/density/README.md) are written proofs.
 
 **[Bacher update](Bacher-game/next/README.md)** · Lean verifies the unique extension of {1, 2, 12, 72}, eventual periodicity for every finite seed and restrictions on consecutive multiples. The [audit](Bacher-game/next/axioms.txt) records the four compiler-backed checks used for the specific example.

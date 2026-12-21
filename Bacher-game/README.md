@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[All scales and all residues](frontier/dilations.md)** · Uniform period bounds for every finite seed. [Sharp periods for ratios 2, 4, 6](frontier/period-families.md) · [Prescribing pair outcomes](frontier/pair-universality.md) · [The smallest doubled pairs](frontier/upper-start.md)
+
 **[General restrictions and sharp examples](frontier/README.md)** · Lean proofs for every positive anchor, the least odd partner of 4 admitting arbitrarily large odd additions, and a sharp example for doubled pairs. [Three numbers that stop a divisibility chain](ratio424/README.md) · [Chain test for every finite seed](chain-window/README.md) · [Written density estimates](density/README.md)
 
 **[Unique extension and general periodicity](next/README.md)** · The only good addition to {1, 2, 12, 72} is 96. The Lean development also covers every finite starting set and a restriction on consecutive multiples.

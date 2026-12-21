@@ -4,6 +4,12 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## What applies to every finite seed
+
+* [Uniform periods](dilations.md) give one threshold and period formula for a finite seed under every positive scaling, including additions outside the scaled multiples. One finite window per scale decides whether arbitrarily large individual additions exist. The constants can be very large.
+* [Prescribed pair outcomes](pair-universality.md) show a limitation of trying to rule out all infinite sets with pair tests alone. When infinitely many additions succeed individually, one can choose an increasing sequence of them with any prescribed pattern of wins and losses between its pairs. This still leaves the tests involving two new numbers together with old numbers.
+* [Sharp period bounds](period-families.md) give the smallest common multipliers 4, 8 and 192 for fresh additions to pairs $p,ep$ with $e=2,4,6$ respectively. At $e=6$ the least period is 144 for [3 and 18](../triple36/README.md), and 1,152 for [6 and 36](SixOptimal.lean).
+
 ## What a single member can force
 
 **If a good set contains 2, all sufficiently large members are multiples of 4.** More generally, fix any member $a$. Then for every sufficiently large member $x$,
@@ -44,7 +50,7 @@ The [finite certificate](FourData.lean) contains 144 periodic rows and 1,216 add
 ## Exact periods for every seed of a given type
 
 * **Pair tests only.** For a finite nonempty positive seed $A$, the test that $x$ forms a P pair with every $a\in A$ has least eventual period $2\operatorname{lcm}(A)$. It works from $x=1$. An elementary reflection gives minimality. Opposite residues modulo $2a$ can both pass only in residue zero. Start at a large common multiple of all $2a$ and step along any proposed period. Its first step and its $(2a-1)$st step are opposite modulo $2a$. See [Reflect](Reflect.lean), `PairWindow.period_iff`. The Lean statement also handles the empty seed using the empty least common multiple 1.
-* **Full tests for a doubled pair.** For every $p>0$, fresh individual additions to $\{p,2p\}$ repeat from $x=1$ with least eventual period $4p$. Even the triple itself obeys a simple recursion. For $z>0$, $(p,2p,z+2p)$ is P exactly when $(p,z)$ is P and $(p,2p,z)$ is not. Iterating twice and imposing the pair tests gives the period. The successful addition $4p$ and the reflection argument give minimality. See [DoublePeriod](DoublePeriod.lean), `BCert.DoublePeriod.triple_shift`, `pure_period` and `period_iff`.
+* **Full tests for a doubled pair.** For every $p>0$, fresh individual additions to $\{p,2p\}$ repeat from $x=1$ with least eventual period $4p$. Even the triple itself obeys a simple recursion. For $z>0$, $(p,2p,z+2p)$ is P exactly when $(p,z)$ is P and $(p,2p,z)$ is not. Iterating twice and imposing the pair tests gives the period. The successful addition $4p$ and the reflection argument give minimality. See [the proof](doubled-period.md) and [DoublePeriod](DoublePeriod.lean), `BCert.DoublePeriod.triple_shift`, `pure_period` and `period_iff`.
 
 For the full game an additional sufficient condition works for any finite seed. If at some point in the periodic region one successful addition is divisible by $2a$ for every member $a$ of the seed, the least pair period divides that full-game period. In particular this holds for every period if such successful common multiples are unbounded. This follows by applying the same reflection argument to the progression starting at that point. [FullPeriod](FullPeriod.lean) proves it directly from the all-subset predicate.
 
@@ -52,7 +58,7 @@ For the full game an additional sufficient condition works for any finite seed. 
 
 Fix an integer $r>1$. Count odd starts $u$ for which both $u$ and $ru$ are in the set.
 
-* The old [bound of two at $r=2$](../next/Doubles.lean) is sharp even for the full game. **All 15 nonempty subsets of 19, 38, 73, 146 are P.** A [strategy with 2,056 certified positions](sharp-double.md) proves this using only Lean’s standard axioms. Scaling gives sharpness at every fixed positive scale.
+* The old [bound of two at $r=2$](../next/Doubles.lean) is sharp even for the full game. **All 15 nonempty subsets of 19, 38, 73, 146 are P.** A [strategy with 2,056 certified positions](sharp-double.md) proves this using only Lean’s standard axioms. Scaling gives sharpness at every fixed positive scale. Among two doubled pairs with odd starts $p<q$, the [least possible smaller start](least-start.md) is 17, attained with 79. The [least possible larger start](upper-start.md) is 73, attained only with 19.
 * For the pair tests alone, infinitely many odd starts are possible **exactly when $r$ is even and at least 6**. See [OddRatio](OddRatio.lean), `PairWindow.odd_start_iff`. The finite cases $r=2,4$ have maxima 2 and 4 for the pair tests. An odd $r$ fails within each pair.
 * Requiring starts coprime to $2r$ changes the answer at 6 and 12. The sharp pair-only maxima there become 4 and 8. The [proof for prime starts](prime-blocks.md) gives an exact criterion for prescribing any sequence of residue classes and links to the Lean sources.
 
@@ -62,7 +68,7 @@ After cancelling $9^i$, write the starts as $u=u_i$ and $3h=9^{j-i}u_j$. Then $h
 
 ## Verification and replay
 
-The proofs above use the [existing multiset game](../next/WordMoves.lean) and the [all-subset extension theorem](../next/AllSeeds.lean). The anchor theorem, periods, ratio classifications and strategy theorem use only `propext`, `Classical.choice` and `Quot.sound`. The results using the table at 4 and 273 also trust Lean’s native evaluator. There are four distinct `native_decide` checks in [FourCheck](FourCheck.lean) and [FourExact](FourExact.lean) combined. [Axiom reports](axioms.txt)
+The proofs above use the [existing multiset game](../next/WordMoves.lean) and the [all-subset extension theorem](../next/AllSeeds.lean). The anchor theorem, periods, ratio classifications and strategy theorem use only `propext`, `Classical.choice` and `Quot.sound`. The scale-uniform, graph, period and least-start results also use only those standard axioms. The results using the table at 4 and 273 additionally trust Lean’s native evaluator. There are four distinct `native_decide` checks in [FourCheck](FourCheck.lean) and [FourExact](FourExact.lean) combined. [Axiom reports](axioms.txt)
 
 Use Lean 4.33.1 with the [pinned Mathlib build](../next/README.md#replay). From the Mathlib project run
 
@@ -70,7 +76,7 @@ Use Lean 4.33.1 with the [pinned Mathlib build](../next/README.md#replay). From 
 lake env sh /path/to/open-math-results/Bacher-game/frontier/replay.sh
 ```
 
-From this directory the following optional checks reproduce the table and run independent tests. The [C++ code](labeled-check.cpp) directly evaluates labelled piles, with no modular criterion or certificate as input. The checks are finite. [Recorded output](labeled-check.txt) · [Strategy regeneration](sharp-double.md#optional-regeneration)
+From this directory the following optional checks reproduce the table and run independent tests. The [C++ code](labeled-check.cpp) directly evaluates labelled piles, with no modular criterion or certificate as input. The checks are finite. [Recorded output](labeled-check.txt) · [Strategy regeneration](sharp-double.md#optional-regeneration) · [Period checks](period-families.md#independent-calculation-and-credits) · [Lower-start certificate](least-start.md#verification) · [Upper-start certificate](upper-start.md)
 
 ```sh
 build=$(mktemp -d)
