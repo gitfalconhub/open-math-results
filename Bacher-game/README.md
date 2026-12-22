@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Exact additions and optimal periods](frontier/patterns.md)** for all starting sets through 16. From 609 onward, the smallest shared period is 2,882,880. The same rules apply in units of any common scale.
+
 **[Every starting set in 1–16](frontier/sixteen.md)** · A starting set contained in 1–15 with even one choice always has infinitely many. At 16 the first two exceptions appear. Lean also checks the exact good supersets of each exception.
 
 **[The first scale with infinitely many additions](frontier/scales.md)** · For 12, 16 and 96 an extra progression appears. Each term can be added on its own. Some pairs of terms already fail.

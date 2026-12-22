@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, exact choices through 16](Bacher-game/frontier/patterns.md)** · Every starting set in the range, unrestricted individual additions and the sharp common period. Includes a Python lookup.
+
 **[Bacher’s game, all starting sets through 16](Bacher-game/frontier/sixteen.md)** · Among 116 nonempty good starting sets, 106 have infinitely many individual additions, eight have none, and two have exactly two choices.
 
 **[Bacher’s game, the first infinite progression for this triple](Bacher-game/frontier/scales.md)** · Scaling 3, 4 and 24 by two or three preserves the entire catalog. At four the triple also admits every number of the form 1152j + 3 individually.

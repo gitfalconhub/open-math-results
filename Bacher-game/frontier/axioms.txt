@@ -1072,3 +1072,93 @@
  pair_data._native.native_decide.ax_1_1,
  power_data._native.native_decide.ax_1_1,
  support._native.native_decide.ax_1_1]
+'BCert.Single.Pattern.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Pattern.exact_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Sixteen.all_rows' depends on axioms: [propext, Quot.sound, all_rows._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.table' depends on axioms: [propext, Quot.sound, table._native.native_decide.ax_1_1]
+'BCert.Single.Pattern.repeats_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Sixteen.row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1,
+ table._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.period_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1,
+ table._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.exact_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ all_rows._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1,
+ table._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.totals_iff' depends on axioms: [propext, Quot.sound]
+'BCert.Single.Sixteen.calculated' depends on axioms: [calculated._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ all_rows._native.native_decide.ax_1_1,
+ calculated._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1,
+ table._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ all_rows._native.native_decide.ax_1_1,
+ calculated._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1,
+ table._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.scaled_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Sixteen.scaled_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Sixteen.grid_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ all_rows._native.native_decide.ax_1_1,
+ calculated._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1,
+ table._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.screen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ all_rows._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1,
+ table._native.native_decide.ax_1_1]
