@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[A stronger period constraint](frontier/full-period.md)** · Each possible loss of a factor of three forces a restriction on every sufficiently large addition.
+
 **[Periods for any number of starting piles](frontier/factor.md)** · A general divisibility test and a sharper conclusion for two residue classes, with credit to Ho2ru for the pair obstruction.
 
 **[A short test and an exact period](frontier/rays.md)** · For even a and b congruent to ±1 modulo a, a window of length 2a decides unboundedness for good pairs with a < b.
