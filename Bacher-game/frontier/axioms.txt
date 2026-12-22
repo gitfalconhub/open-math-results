@@ -530,3 +530,60 @@
 'BCert.SharpGrid.every' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BCert.SharpGrid.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BCert.SharpGrid.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.PartialCycle.shift' depends on axioms: [propext, Quot.sound]
+'BCert.PartialCycle.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Seventy.base_ok' depends on axioms: [propext, Quot.sound, base_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.tail_ok' depends on axioms: [propext, Quot.sound, tail_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.early_ok' depends on axioms: [propext, Quot.sound, early_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.late_ok' depends on axioms: [propext, Quot.sound, late_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.replies' depends on axioms: [propext, Quot.sound, replies._native.native_decide.ax_1_1]
+'BCert.Seventy.seed_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Seventy.exact_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_ok._native.native_decide.ax_1_1,
+ early_ok._native.native_decide.ax_1_1,
+ late_ok._native.native_decide.ax_1_1,
+ tail_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.proper_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_ok._native.native_decide.ax_1_1,
+ early_ok._native.native_decide.ax_1_1,
+ late_ok._native.native_decide.ax_1_1,
+ tail_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.reply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_ok._native.native_decide.ax_1_1,
+ replies._native.native_decide.ax_1_1,
+ tail_ok._native.native_decide.ax_1_1]
+'BCert.scaled_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Seventy.scaled_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_ok._native.native_decide.ax_1_1,
+ early_ok._native.native_decide.ax_1_1,
+ late_ok._native.native_decide.ax_1_1,
+ tail_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.classify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_ok._native.native_decide.ax_1_1,
+ early_ok._native.native_decide.ax_1_1,
+ late_ok._native.native_decide.ax_1_1,
+ tail_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_ok._native.native_decide.ax_1_1,
+ early_ok._native.native_decide.ax_1_1,
+ late_ok._native.native_decide.ax_1_1,
+ tail_ok._native.native_decide.ax_1_1]
+'BCert.Seventy.finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ base_ok._native.native_decide.ax_1_1,
+ early_ok._native.native_decide.ax_1_1,
+ late_ok._native.native_decide.ax_1_1,
+ tail_ok._native.native_decide.ax_1_1]

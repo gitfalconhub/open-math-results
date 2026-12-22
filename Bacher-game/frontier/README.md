@@ -4,6 +4,10 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## Seventy successes and a permanent obstruction
+
+**[Exactly seventy individual additions](seventy.md).** For 3, 4 and 24 the smaller subset tests allow all multiples of 48. The full game fails from the seventy-first multiple onward. [The general proof for partial labels](PartialCycle.lean) allows undetermined positions in the periodic calculation. [The numerical certificates](SeventyCheck.lean) use Lean’s native evaluator.
+
 ## How scaling changes the answer
 
 **[The optimal multiplier for 3k and 10k](sharp-grid.md).** Allow any new integer above the starting pair. The full third-heap test has period $1440k$ from $232k$ onward. No smaller multiplier works uniformly. Equality for the least period holds whenever 11 divides $k$. For [6 and 20](off-grid.md), the least period is 240 and it starts at 42.

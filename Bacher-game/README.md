@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[A finite list of seventy extensions](frontier/seventy.md)** · With 3, 4 and 24, the last possible addition is 3,360. The proof certifies only the outcomes needed for a decision. It excludes every infinite good set containing this triple.
+
 **[Scaling 3 and 10](frontier/sharp-grid.md)** · With no divisibility condition on the new heap, the least eventual period for 6 and 20 is 240. For 33 and 110 it is 15,840. The proof determines the optimal common multiplier for all scales. [The first blocked pair is 7 and 12](frontier/least-pair.md) · [Explicit odd-anchor threshold](frontier/odd-bound.md)
 
 **[Exact periods for every odd anchor paired with three times that anchor plus one](frontier/odd-anchors.md)** · For 5 and 16 the least eventual period of the third-heap test is 160. Every positive multiple of 160 works individually. [Exact counts](frontier/odd-family.md) · [Three complete lists](frontier/odd-good.md) · [Propagation to other triples](frontier/odd-three.md)

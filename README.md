@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, exactly seventy ways to add a fourth heap](Bacher-game/frontier/seventy.md)** · Starting with 3, 4 and 24, every larger multiple of 48 passes all fourteen proper subset tests. Only the first seventy survive the full game.
+
 **[Bacher’s game, an optimal period at every scale divisible by 11](Bacher-game/frontier/sharp-grid.md)** · For 33 and 110 the test for adding one number has least eventual period 15,840. The general bound covers every pair $3k,10k$. [The first blocked pair](Bacher-game/frontier/least-pair.md) · [An explicit bound for odd anchors](Bacher-game/frontier/odd-bound.md)
 
 **[Bacher’s game, exact periods for an infinite family](Bacher-game/frontier/odd-anchors.md)** · For every positive odd $a$, the test for adding a third heap to $a$ and $3a+1$ has least eventual period $2a(3a+1)$. Every positive multiple of this period works individually. [Exact counts and proof](Bacher-game/frontier/odd-family.md)
