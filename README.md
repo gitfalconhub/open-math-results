@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, the first obstruction at 72](Bacher-game/frontier/first-block.md)** · Start with 1 and 2. Every eligible third number below 72 admits each larger even multiple individually. At 72 no larger multiple works. The [exact list](Bacher-game/frontier/Row12SeventyTwo.lean) still contains infinitely many other additions. [Restrictions for arbitrary good sets](Bacher-game/frontier/forbidden-differences.md) apply at every scale.
+
 **[Bacher’s game, uniform bounds](Bacher-game/frontier/dilations.md)** · A single calculation bounds the repeating test under every rescaling of a finite seed. For pairs of the form $p,6p$, [the optimal common period multiplier is 192](Bacher-game/frontier/period-families.md). If infinitely many numbers work individually, their [pair outcomes can realize any countable graph](Bacher-game/frontier/pair-universality.md).
 
 **[Bacher’s game, new results](Bacher-game/frontier/README.md)** · Every good set containing 2 eventually consists of multiples of 4. The [sharp doubled-pair example](Bacher-game/frontier/sharp-double.md) and [a divisibility-chain obstruction](Bacher-game/ratio424/README.md) use the full game rules. The [density estimates](Bacher-game/density/README.md) are written proofs.

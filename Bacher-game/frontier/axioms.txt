@@ -132,3 +132,142 @@
 'BCert.universal_extensions_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BCert.UniversalPairs.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BCert.extension_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.aligned_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.aligned_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.mixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.mixed_window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.swapF' depends on axioms: [Quot.sound]
+'BCert.Row12.banF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.fullRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.mixedBan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.evenBan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.stepE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.stepD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.stepH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.base12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.either_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.joint_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.small_joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.two_joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.aligned_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.aligned_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.unbounded_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.FourTail.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.FourTail.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.FourTail.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.FourTail.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.accept_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.finite_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.least_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.first_switch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ checked._native.native_decide.ax_1_1]
+'BCert.Row12.eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.all_smaller' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ checked._native.native_decide.ax_1_1]
+'BCert.Row12.no_even_multiple_72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ checked._native.native_decide.ax_1_1]
+'BCert.Row12.first_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ checked._native.native_decide.ax_1_1]
+'BCert.EvenRay.climb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.next_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.period_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.exact72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ segment._native.native_decide.ax_1_1]
+'BCert.Row12.period72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ segment._native.native_decide.ax_1_1]
+'BCert.Row12.minimal72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ checked._native.native_decide.ax_1_1,
+ segment._native.native_decide.ax_1_1]
+'BCert.RayGap.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RayGap.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RayGap.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RayGap.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.filter72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.Row12.block72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.Row12.bound_after_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.sum_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.sum_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.from_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.middle_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.four_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.EvenRay.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Row12.nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.Row12.twentyfour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.Row12.sharp_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ checked._native.native_decide.ax_1_1]
+'BCert.Row12.separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.Row12.cannot_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ certified._native.native_decide.ax_1_1]
+'BCert.Row12.unique24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ certified._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.RaySymbolic.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RaySymbolic.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RaySymbolic.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RaySymbolic.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RayGap.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RayGap.no_one_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.RayGap.six_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

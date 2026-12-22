@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Why 72 is the first obstruction](frontier/first-block.md)** · With 1, 2 and 72, both 96 and 120 work individually. They cannot be added together. Lean verifies every larger individual addition, the sharp result for smaller third numbers, and the restrictions on scaled copies. [Four-pile proof](frontier/paired-rows.md) · [General gap restriction](frontier/forbidden-differences.md) · [Single eventual residue at 4](frontier/anchor-four.md)
+
 **[All scales and all residues](frontier/dilations.md)** · Uniform period bounds for every finite seed. [Sharp periods for ratios 2, 4, 6](frontier/period-families.md) · [Prescribing pair outcomes](frontier/pair-universality.md) · [The smallest doubled pairs](frontier/upper-start.md)
 
 **[General restrictions and sharp examples](frontier/README.md)** · Lean proofs for every positive anchor, the least odd partner of 4 admitting arbitrarily large odd additions, and a sharp example for doubled pairs. [Three numbers that stop a divisibility chain](ratio424/README.md) · [Chain test for every finite seed](chain-window/README.md) · [Written density estimates](density/README.md)

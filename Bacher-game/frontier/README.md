@@ -4,10 +4,19 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## When adding a multiple stops working
+
+With 1 and 2 already present, the lowest eligible third number with no successful larger multiple is **72**. Its full list of individual additions is periodic from 265 onward with least period 144. For example 96 and 120 work separately. Their pair fails, so they cannot occur together. [Exact list and proof](first-block.md) · [Shorter thresholds for all four-pile rows starting with 1 and 2](paired-rows.md)
+
+Two further results show how a few known numbers constrain an otherwise arbitrary set.
+
+* Given $4d$ in the set, all sufficiently large $n$ with $dn$ in the set share one remainder modulo 8. [Proof](anchor-four.md)
+* Given $da$ and $db$ in the set with $a$ even and $b$ one away from a multiple of $a$, two later normalized members cannot differ by $b$ modulo $2a$ once both reach $b(3a+b)$. [Forbidden differences](forbidden-differences.md) · [Three possible lists at 6](six-classes.md) · [The triple period](even-rays.md) · [Two additional classes](middle-classes.md)
+
 ## What applies to every finite seed
 
 * [Uniform periods](dilations.md) give one threshold and period formula for a finite seed under every positive scaling, including additions outside the scaled multiples. One finite window per scale decides whether arbitrarily large individual additions exist. The constants can be very large.
-* [Prescribed pair outcomes](pair-universality.md) show a limitation of trying to rule out all infinite sets with pair tests alone. When infinitely many additions succeed individually, one can choose an increasing sequence of them with any prescribed pattern of wins and losses between its pairs. This still leaves the tests involving two new numbers together with old numbers.
+* [Prescribed pair outcomes](pair-universality.md) show a limitation of trying to rule out all infinite sets with pair tests alone. When infinitely many additions succeed individually, one can choose an increasing sequence of them with any prescribed pattern of wins and losses between its pairs. For additions divisible by twice every old number, the pair also determines all triples with one old number. [Mixed triples](mixed-triples.md) · [Exact tests left for two additions](remaining-tests.md)
 * [Sharp period bounds](period-families.md) give the smallest common multipliers 4, 8 and 192 for fresh additions to pairs $p,ep$ with $e=2,4,6$ respectively. At $e=6$ the least period is 144 for [3 and 18](../triple36/README.md), and 1,152 for [6 and 36](SixOptimal.lean).
 
 ## What a single member can force
@@ -68,7 +77,7 @@ After cancelling $9^i$, write the starts as $u=u_i$ and $3h=9^{j-i}u_j$. Then $h
 
 ## Verification and replay
 
-The proofs above use the [existing multiset game](../next/WordMoves.lean) and the [all-subset extension theorem](../next/AllSeeds.lean). The anchor theorem, periods, ratio classifications and strategy theorem use only `propext`, `Classical.choice` and `Quot.sound`. The scale-uniform, graph, period and least-start results also use only those standard axioms. The results using the table at 4 and 273 additionally trust Lean’s native evaluator. There are four distinct `native_decide` checks in [FourCheck](FourCheck.lean) and [FourExact](FourExact.lean) combined. [Axiom reports](axioms.txt)
+The proofs above use the [existing multiset game](../next/WordMoves.lean) and the [all-subset extension theorem](../next/AllSeeds.lean). The anchor theorem, periods, ratio classifications and strategy theorem use only `propext`, `Classical.choice` and `Quot.sound`. The scale-uniform, graph, period and least-start results also use only those standard axioms. The general four-pile recurrence, joint reductions, restrictions at 4 and 6, and even-anchor period proofs use only these standard axioms. For the numerical results around 72, the native evaluator checks the existing game table, two queries and a separate finite proof of incompatibility among four additions. These computations are identified in [the proof guide](first-block.md). The results using the table at 4 and 273 additionally trust Lean’s native evaluator. There are four distinct `native_decide` checks in [FourCheck](FourCheck.lean) and [FourExact](FourExact.lean) combined. [Axiom reports](axioms.txt)
 
 Use Lean 4.33.1 with the [pinned Mathlib build](../next/README.md#replay). From the Mathlib project run
 
@@ -92,6 +101,6 @@ python3 -B ratio_examples.py
 
 Work by [gitfalconhub](https://github.com/gitfalconhub) using OpenAI Codex and independent AI checks. Gemini Helium High’s Obstructions Analyst in the Antigravity desktop app suggested the odd-row pattern at 2 and the recurrence approach. The explicit threshold, proofs and verification here were developed and checked separately. We used the catalogue rules credited to Sudharsan Rajendiran.
 
-For earlier work see [Toolbloxindex](https://github.com/Toolbloxindex/solved-problems/tree/a4afd5f93a48ce57c1e39af742b454ec777502fb/results/bacher-subtractive-euclid-maximal-triple) and [Yuanhongde Wang](https://mathoverflow.net/a/518491) on fixed-pile periodicity, [UlteriorAI](https://github.com/lefttosolve2/open-math-agents/pull/157099) on triples anchored at 1, and [sunidhiashtekar](https://github.com/lefttosolve2/open-math-agents/pull/223090) on the determinant criterion. The [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=mo-401753) includes LDJAI’s alternating consecutive pairs (934175), Ho2ru’s three-pile period bound and progression obstruction (2625653 and 2625942), and yuka30240’s pairwise constructions (2764521). No claim of priority or platform credit is made.
+For earlier work see [Toolbloxindex](https://github.com/Toolbloxindex/solved-problems/tree/a4afd5f93a48ce57c1e39af742b454ec777502fb/results/bacher-subtractive-euclid-maximal-triple) and [Yuanhongde Wang](https://mathoverflow.net/a/518491) on fixed-pile periodicity, [UlteriorAI](https://github.com/lefttosolve2/open-math-agents/pull/157099) on triples anchored at 1, and [sunidhiashtekar](https://github.com/lefttosolve2/open-math-agents/pull/223090) on the determinant criterion. The [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=mo-401753) includes LDJAI’s alternating consecutive pairs (934175), Ho2ru’s three-pile period bound and progression obstruction (2625653 and 2625942), and yuka30240’s pairwise constructions (2764521). Ho2ru’s notes 2625693 and 2625764 give the odd-pile rules, an overlapping four-pile classification, and the obstruction at 72. Notes 2625653 and 2625740 analyze triple periods. The [four-pile proof](paired-rows.md) and [even-anchor result](even-rays.md) give the precise overlap and new bounds. No claim of priority or platform credit is made.
 
 See also [the pattern $d,4d,24d$](../ratio424/README.md), [the general chain test](../chain-window/README.md) and [written density bounds](../density/README.md).
