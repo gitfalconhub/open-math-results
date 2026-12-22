@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[A sharp period for an infinite family of pairs](Bacher-game/frontier/rays.md)** · For good pairs {4, b} with odd b > 4 and infinitely many additions, the least eventual period is exactly 8b.
+
 **[When a pair runs out of choices](Bacher-game/frontier/pairs83.md)** · The first possible larger member is 83. Three smaller pairs have unlimited individual choices but no infinite good superset.
 
 **[Bacher’s game, repeated scaled patterns](Bacher-game/frontier/copies.md)** · A prime-power restriction on infinitely many copies, with a finite necessary test at each fixed scale.

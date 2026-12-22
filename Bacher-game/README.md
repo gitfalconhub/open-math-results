@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[A short test and an exact period](frontier/rays.md)** · For even a and b congruent to ±1 modulo a, a window of length 2a decides unboundedness for good pairs with a < b.
+
 **[Sharp thresholds for additions](frontier/pairs83.md)** · Every good pair through 82 has infinitely many additions. The pair {4, 83} has exactly 60.
 
 **[A restriction on repeated patterns](frontier/copies.md)** gives a common prime for the scales of a hypothetical infinite family. Examples include 1, 2, 72 and 3, 4, 24.
