@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[The complete list for 3, 4 and 24](frontier/joint.md)** · There are 92 ways to add two numbers and no way to add three. Of the 163 good sets containing these anchors, 104 cannot be enlarged by any positive integer.
+
 **[A finite list of seventy extensions](frontier/seventy.md)** · With 3, 4 and 24, the last possible addition is 3,360. The proof certifies only the outcomes needed for a decision. It excludes every infinite good set containing this triple.
 
 **[Scaling 3 and 10](frontier/sharp-grid.md)** · With no divisibility condition on the new heap, the least eventual period for 6 and 20 is 240. For 33 and 110 it is 15,840. The proof determines the optimal common multiplier for all scales. [The first blocked pair is 7 and 12](frontier/least-pair.md) · [Explicit odd-anchor threshold](frontier/odd-bound.md)

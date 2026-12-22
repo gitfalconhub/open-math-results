@@ -4,6 +4,10 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## All supersets of the anchor triple
+
+**[Complete classification for 3, 4 and 24](joint.md).** The 70 individual additions give 92 pairs that work together. No three work at once. [The final theorems](JointFinal.lean) identify every good superset and every maximal one. [PackedSound](PackedSound.lean) proves the game checker sound without numerical assumptions. [JointPairTest](JointPairTest.lean), [JointTripleTest](JointTripleTest.lean) and [JointGraph](JointGraph.lean) use Lean’s native evaluator. The full pair check can run for many minutes.
+
 ## Seventy successes and a permanent obstruction
 
 **[Exactly seventy individual additions](seventy.md).** For 3, 4 and 24 the smaller subset tests allow all multiples of 48. The full game fails from the seventy-first multiple onward. [The general proof for partial labels](PartialCycle.lean) allows undetermined positions in the periodic calculation. [The numerical certificates](SeventyCheck.lean) use Lean’s native evaluator.
