@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Exact periods for every odd anchor paired with three times that anchor plus one](frontier/odd-anchors.md)** · For 5 and 16 the least eventual period of the third-heap test is 160. Every positive multiple of 160 works individually. [Exact counts](frontier/odd-family.md) · [Three complete lists](frontier/odd-good.md) · [Propagation to other triples](frontier/odd-three.md)
+
 **[The three forms of a possible solution](frontier/gcd-patterns.md)** · Lean verifies a reduction for every infinite candidate. A second [criterion](frontier/prescribed.md) applies to any prescribed starting set. The infinite question remains open. [Exact periods for 14 and 19](frontier/period-1419.md) · [Compatible remainders](frontier/limits.md) · [Five interval cases](frontier/interval-seeds.md)
 
 **[Why 72 is the first obstruction](frontier/first-block.md)** · With 1, 2 and 72, both 96 and 120 work individually. They cannot be added together. Lean verifies every larger individual addition, the sharp result for smaller third numbers, and the restrictions on scaled copies. [Four-pile proof](frontier/paired-rows.md) · [General gap restriction](frontier/forbidden-differences.md) · [Single eventual residue at 4](frontier/anchor-four.md)

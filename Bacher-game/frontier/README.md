@@ -4,6 +4,14 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## Odd anchors and exact periods
+
+**[For every odd $a$, start with $a$ and $3a+1$](odd-anchors.md).** The least eventual period for a third number is $2a(3a+1)$. All positive multiples of that period work, even the first one. For example 5 and 16 admit every positive multiple of 160 individually. An arbitrary good set containing this pair has only finitely many odd members. The theorem also applies under common scaling, with the fresh member on the same grid.
+
+The [exact count](odd-family.md) covers arithmetic progressions of additions. [Three lists from the start](odd-good.md) give all additions to 3 paired with 4, 10 or 16. They use the entire seven-subset test.
+
+For higher triples [a finite criterion](odd-three.md), [a paired-failure test](symmetric.md) and [a two-direction path argument](two-fronts.md) identify a remaining step. They do not give a uniform proof of parity for all second heaps. The 34 Lean modules in this update have 95 printed axiom reports, all within the three standard axioms.
+
 ## The infinite-set question
 
 Two reductions apply to the original question, with every finite subset size included.
@@ -13,7 +21,7 @@ Two reductions apply to the original question, with every finite subset size inc
 
 For [two simultaneous additions](two-new.md) to an arbitrary seed, a fixed choice of remainders leaves one evaluation per outer candidate. With 1 and 2 as seed, the [zero limit](JointTwelve.lean) leads to a divisibility question about the single position $(1,2,4p,8p(p+1))$.
 
-For [a class of limits](finite-support.md), the first remaining tests start at four heaps. For pairs, [an arithmetic classification](profinite-pairs.md) covers arbitrary limits. Its first case is checked in Lean. Its other cases are written proofs with separate finite checks. A [pairwise P example with no infinite even-quotient subchain](pair-separation.md) is verified in Lean. The current update adds 31 Lean modules and 91 audited declarations, all using only the standard axioms.
+For [a class of limits](finite-support.md), the first remaining tests start at four heaps. For pairs, [an arithmetic classification](profinite-pairs.md) covers arbitrary limits. Its first case is checked in Lean. Its other cases are written proofs with separate finite checks. A [pairwise P example with no infinite even-quotient subchain](pair-separation.md) is verified in Lean. The gcd and residue update added 31 Lean modules and 91 audited declarations, all using only the standard axioms.
 
 [An exact period of 21,280](period-1419.md) for single additions to 14 and 19 illustrates how much the number of tests matters. The triple alone has least period 160. [The five interval cases](interval-seeds.md) explain precisely which anchors support the earlier interval argument.
 
@@ -108,11 +116,13 @@ cmp FourData.lean "$build/FourData.lean"
 c++ -std=c++17 -O2 labeled-check.cpp -o "$build/check"
 "$build/check"
 python3 -B ratio_examples.py
+python3 -B check_odd.py
+python3 -B generate_odd.py | cmp - OddGoodSeeds.lean
 ```
 
 ## Sources and credit
 
-Work by [gitfalconhub](https://github.com/gitfalconhub) using OpenAI Codex and independent AI checks. Gemini Helium High’s Obstructions Analyst in the Antigravity desktop app suggested the odd-row pattern at 2 and the recurrence approach. The explicit threshold, proofs and verification here were developed and checked separately. The later Gemini desktop app reviews included a thinning and compactness discussion. The exact selection, seed and gcd theorems were developed and checked using Codex. We used the catalogue rules credited to Sudharsan Rajendiran.
+Work by [gitfalconhub](https://github.com/gitfalconhub) using OpenAI Codex and independent AI checks. Gemini Helium High’s Obstructions Analyst in the Antigravity desktop app suggested the odd-row pattern at 2 and the recurrence approach. The explicit threshold, proofs and verification here were developed and checked separately. A later Gemini Helium High review in the Antigravity desktop app suggested the odd rows at anchor three. Additional agents discussed thinning and compactness. The [odd-anchor proof](odd-anchors.md) adapts yuka30240’s propagation steps from board note 2764544. The exact selection, seed and gcd theorems were developed and checked using Codex. We used the catalogue rules credited to Sudharsan Rajendiran.
 
 For earlier work see [Toolbloxindex](https://github.com/Toolbloxindex/solved-problems/tree/a4afd5f93a48ce57c1e39af742b454ec777502fb/results/bacher-subtractive-euclid-maximal-triple) and [Yuanhongde Wang](https://mathoverflow.net/a/518491) on fixed-pile periodicity, [UlteriorAI](https://github.com/lefttosolve2/open-math-agents/pull/157099) on triples anchored at 1, and [sunidhiashtekar](https://github.com/lefttosolve2/open-math-agents/pull/223090) on the determinant criterion. The [Left to Solve board](https://lefttosolve.com/api/desk/board?problem=mo-401753) includes LDJAI’s alternating consecutive pairs (934175), Ho2ru’s three-pile period bound and progression obstruction (2625653 and 2625942), and yuka30240’s pairwise constructions (2764521). Ho2ru’s notes 2625693 and 2625764 give the odd-pile rules, an overlapping four-pile classification, and the obstruction at 72. Notes 2625653 and 2625740 analyze triple periods. The [four-pile proof](paired-rows.md) and [even-anchor result](even-rays.md) give the precise overlap and new bounds. No claim of priority or platform credit is made.
 

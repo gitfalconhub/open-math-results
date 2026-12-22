@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, exact periods for an infinite family](Bacher-game/frontier/odd-anchors.md)** · For every positive odd $a$, the test for adding a third heap to $a$ and $3a+1$ has least eventual period $2a(3a+1)$. Every positive multiple of this period works individually. [Exact counts and proof](Bacher-game/frontier/odd-family.md)
+
 **[Bacher’s game, three possible forms](Bacher-game/frontier/gcd-patterns.md)** · Lean verifies a reduction applying to every candidate for the infinite-set question. A [second criterion](Bacher-game/frontier/prescribed.md) keeps any finite starting set. Infinite existence remains open.
 
 **[Bacher’s game, the first obstruction at 72](Bacher-game/frontier/first-block.md)** · Start with 1 and 2. Every eligible third number below 72 admits each larger even multiple individually. At 72 no larger multiple works. The [exact list](Bacher-game/frontier/Row12SeventyTwo.lean) still contains infinitely many other additions. [Restrictions for arbitrary good sets](Bacher-game/frontier/forbidden-differences.md) apply at every scale.
