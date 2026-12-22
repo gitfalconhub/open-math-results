@@ -1218,3 +1218,104 @@
  Seventy.early_ok._native.native_decide.ax_1_1,
  Seventy.late_ok._native.native_decide.ax_1_1,
  Seventy.tail_ok._native.native_decide.ax_1_1]
+'BCert.Single.Examples.examples' depends on axioms: [propext, Quot.sound, examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.detail' depends on axioms: [propext, Quot.sound, detail._native.native_decide.ax_1_1]
+'BCert.Single.Examples.results' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.only_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1]
+'BCert.Single.Examples.attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.sixty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ detail._native.native_decide.ax_1_1,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.exact65' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ detail._native.native_decide.ax_1_1,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.unbounded65' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ detail._native.native_decide.ax_1_1,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.tail65' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ detail._native.native_decide.ax_1_1,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.bounded65' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ detail._native.native_decide.ax_1_1,
+ examples._native.native_decide.ax_1_1]
+'BCert.Single.Examples.at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ detail._native.native_decide.ax_1_1,
+ examples._native.native_decide.ax_1_1]
+'BCert.LocalWindow.decoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.stable' depends on axioms: [propext, Quot.sound]
+'BCert.LocalWindow.from_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.every_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Examples.checked' depends on axioms: [propext, Quot.sound, checked._native.native_decide.ax_1_1]
+'BCert.Single.Examples.two_more' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checked._native.native_decide.ax_1_1]
+'BCert.Single.Examples.confine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Examples.masks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checked._native.native_decide.ax_1_1,
+ examples._native.native_decide.ax_1_1]
+'BCert.LocalWindow.coverage' depends on axioms: [propext, Quot.sound, coverage._native.native_decide.ax_1_1]
+'BCert.LocalWindow.below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ coverage._native.native_decide.ax_1_1]
+'BCert.LocalWindow.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Examples.checked._native.native_decide.ax_1_1,
+ Examples.examples._native.native_decide.ax_1_1]
+'BCert.LocalWindow.gate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ coverage._native.native_decide.ax_1_1,
+ Examples.checked._native.native_decide.ax_1_1,
+ Examples.examples._native.native_decide.ax_1_1]
+'BCert.LocalWindow.contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ coverage._native.native_decide.ax_1_1,
+ Examples.checked._native.native_decide.ax_1_1,
+ Examples.examples._native.native_decide.ax_1_1]
+'BCert.LocalWindow.least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ coverage._native.native_decide.ax_1_1,
+ Examples.detail._native.native_decide.ax_1_1,
+ Examples.examples._native.native_decide.ax_1_1]

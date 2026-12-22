@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Sharp thresholds for additions](frontier/pairs83.md)** · Every good pair through 82 has infinitely many additions. The pair {4, 83} has exactly 60.
+
 **[A restriction on repeated patterns](frontier/copies.md)** gives a common prime for the scales of a hypothetical infinite family. Examples include 1, 2, 72 and 3, 4, 24.
 
 **[Exact additions and optimal periods](frontier/patterns.md)** for all starting sets through 16. From 609 onward, the smallest shared period is 2,882,880. The same rules apply in units of any common scale.

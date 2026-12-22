@@ -20,6 +20,10 @@ These are partial results. Some concern good sets, others concern just the neces
 
 [The prime-power condition](copies.md) applies to any pattern with an indicated ratio and a bound on the number of copies in its good supersets. [CopyTest](CopyTest.lean) reduces the necessary separate tests at each fixed scale to a finite period.
 
+## Two different obstacles to growth
+
+[Sharp thresholds at 17, 65 and 83](pairs83.md) include the classification of every pair through 82, the first failures of a necessary divisibility test, and the smallest possible maximum of a starting set with exactly one addition. [PairHorizon](PairHorizon.lean) gives the main statements.
+
 ## All supersets of the anchor triple
 
 **[Complete classification for 3, 4 and 24](joint.md).** The 70 individual additions give 92 pairs that work together. No three work at once. [The final theorems](JointFinal.lean) identify every good superset and every maximal one. [PackedSound](PackedSound.lean) proves the game checker sound without numerical assumptions. [JointPairTest](JointPairTest.lean), [JointTripleTest](JointTripleTest.lean) and [JointGraph](JointGraph.lean) use Lean’s native evaluator. The full pair check can run for many minutes.
