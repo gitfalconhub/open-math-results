@@ -4,13 +4,21 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## How scaling changes the answer
+
+**[The optimal multiplier for 3k and 10k](sharp-grid.md).** Allow any new integer above the starting pair. The full third-heap test has period $1440k$ from $232k$ onward. No smaller multiplier works uniformly. Equality for the least period holds whenever 11 divides $k$. For [6 and 20](off-grid.md), the least period is 240 and it starts at 42.
+
+**[The first blocked pair](least-pair.md).** The obstruction at 7 and 12 is due to yuka30240. Among good pairs with larger member at most 12 it is the only one admitting no larger multiple of that member. Each of the 37 other good pairs has a successful multiplier between 2 and 8. This is a two-heap starting set. The [obstruction at 72](first-block.md) is a separate question starting with 1 and 2 already fixed.
+
+[An explicit cutoff](odd-bound.md) also bounds the start of the odd-anchor result below. All 69 axiom reports for these 24 new Lean modules use only the three standard axioms.
+
 ## Odd anchors and exact periods
 
 **[For every odd $a$, start with $a$ and $3a+1$](odd-anchors.md).** The least eventual period for a third number is $2a(3a+1)$. All positive multiples of that period work, even the first one. For example 5 and 16 admit every positive multiple of 160 individually. An arbitrary good set containing this pair has only finitely many odd members. The theorem also applies under common scaling, with the fresh member on the same grid.
 
 The [exact count](odd-family.md) covers arithmetic progressions of additions. [Three lists from the start](odd-good.md) give all additions to 3 paired with 4, 10 or 16. They use the entire seven-subset test.
 
-For higher triples [a finite criterion](odd-three.md), [a paired-failure test](symmetric.md) and [a two-direction path argument](two-fronts.md) identify a remaining step. They do not give a uniform proof of parity for all second heaps. The 34 Lean modules in this update have 95 printed axiom reports, all within the three standard axioms.
+For higher triples [a finite criterion](odd-three.md), [a paired-failure test](symmetric.md) and [a two-direction path argument](two-fronts.md) identify a remaining step. They do not give a uniform proof of parity for all second heaps. The 34 Lean modules in the odd-anchor update have 95 printed axiom reports, all within the three standard axioms.
 
 ## The infinite-set question
 
@@ -118,6 +126,14 @@ c++ -std=c++17 -O2 labeled-check.cpp -o "$build/check"
 python3 -B ratio_examples.py
 python3 -B check_odd.py
 python3 -B generate_odd.py | cmp - OddGoodSeeds.lean
+python3 -B check_least_pair.py
+python3 -B check_grid.py
+python3 -B uniform_grid.py
+python3 -B generate_least.py | cmp - LeastPairSeeds.lean
+python3 -B generate_choices.py | cmp - LeastChoices.lean
+python3 -B gen_off.py | cmp - OffSeeds.lean
+python3 -B generate_eleven.py | cmp - ElevenSeeds.lean
+python3 -B propose.py | cmp - SharpData.lean
 ```
 
 ## Sources and credit
