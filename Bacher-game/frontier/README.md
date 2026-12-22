@@ -28,6 +28,10 @@ These are partial results. Some concern good sets, others concern just the neces
 
 [RayBridge](RayBridge.lean) connects a test on 2a consecutive columns to actual additions to a good pair. The [proof and conditions](rays.md) include the sharp period for powers of two on the two specified residue classes and the full tail when the divisibility test fails.
 
+## The factor of three in addition periods
+
+[The proof](factor.md) applies [a Lean proof of Ho2ru’s progression lemma](LiftIndex.lean) to [all starting sets](LiftSeeds.lean). For the two specified residue classes it gives just [two possible values](RayFull.lean) for the least eventual period, and a single value when 3 does not divide the smaller pile.
+
 ## All supersets of the anchor triple
 
 **[Complete classification for 3, 4 and 24](joint.md).** The 70 individual additions give 92 pairs that work together. No three work at once. [The final theorems](JointFinal.lean) identify every good superset and every maximal one. [PackedSound](PackedSound.lean) proves the game checker sound without numerical assumptions. [JointPairTest](JointPairTest.lean), [JointTripleTest](JointTripleTest.lean) and [JointGraph](JointGraph.lean) use Lean’s native evaluator. The full pair check can run for many minutes.

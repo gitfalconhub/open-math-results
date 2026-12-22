@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[A restriction on all extension periods](Bacher-game/frontier/factor.md)** · For any finite starting set with infinitely many choices, twice every starting number divides three times any eventual period.
+
 **[A sharp period for an infinite family of pairs](Bacher-game/frontier/rays.md)** · For good pairs {4, b} with odd b > 4 and infinitely many additions, the least eventual period is exactly 8b.
 
 **[When a pair runs out of choices](Bacher-game/frontier/pairs83.md)** · The first possible larger member is 83. Three smaller pairs have unlimited individual choices but no infinite good superset.
