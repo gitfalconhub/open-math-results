@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, the first infinite progression for this triple](Bacher-game/frontier/scales.md)** · Scaling 3, 4 and 24 by two or three preserves the entire catalog. At four the triple also admits every number of the form 1152j + 3 individually.
+
 **[Bacher’s game, all 163 good sets containing 3, 4 and 24](Bacher-game/frontier/joint.md)** · At most two extra numbers can be added together. Exactly 104 of the sets are maximal among all positive good sets.
 
 **[Bacher’s game, exactly seventy ways to add a fourth heap](Bacher-game/frontier/seventy.md)** · Starting with 3, 4 and 24, every larger multiple of 48 passes all fourteen proper subset tests. Only the first seventy survive the full game.

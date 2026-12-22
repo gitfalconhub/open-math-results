@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[The first scale with infinitely many additions](frontier/scales.md)** · For 12, 16 and 96 an extra progression appears. Each term can be added on its own. Some pairs of terms already fail.
+
 **[The complete list for 3, 4 and 24](frontier/joint.md)** · There are 92 ways to add two numbers and no way to add three. Of the 163 good sets containing these anchors, 104 cannot be enlarged by any positive integer.
 
 **[A finite list of seventy extensions](frontier/seventy.md)** · With 3, 4 and 24, the last possible addition is 3,360. The proof certifies only the outcomes needed for a decision. It excludes every infinite good set containing this triple.

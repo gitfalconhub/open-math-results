@@ -4,6 +4,10 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## When new residue classes appear
+
+**[The first scale with infinitely many individual additions](scales.md).** For the triple 3, 4 and 24, doubling or tripling preserves the full catalog. Multiplying by four adds the entire progression 3, 1155, 2307, … . [StrideProof](StrideProof.lean) proves the finite calculation covers every index. [PhaseExact](PhaseExact.lean) and [PhaseCatalog](PhaseCatalog.lean) state the game results.
+
 ## All supersets of the anchor triple
 
 **[Complete classification for 3, 4 and 24](joint.md).** The 70 individual additions give 92 pairs that work together. No three work at once. [The final theorems](JointFinal.lean) identify every good superset and every maximal one. [PackedSound](PackedSound.lean) proves the game checker sound without numerical assumptions. [JointPairTest](JointPairTest.lean), [JointTripleTest](JointTripleTest.lean) and [JointGraph](JointGraph.lean) use Lean’s native evaluator. The full pair check can run for many minutes.
