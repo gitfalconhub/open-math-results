@@ -929,3 +929,146 @@
  early_ok._native.native_decide.ax_1_1,
  late_ok._native.native_decide.ax_1_1,
  tail_ok._native.native_decide.ax_1_1]
+'BCert.Single.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.exact_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.triple_mem' depends on axioms: [propext, Quot.sound]
+'BCert.Single.census_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.report' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Sixteen.complete' depends on axioms: [propext, Quot.sound, complete._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.counts' depends on axioms: [propext, Quot.sound, counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.lookup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.result' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.closed_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.finite_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.pair_data' depends on axioms: [propext, Quot.sound, pair_data._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.pair_pass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ pair_data._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.power_data' depends on axioms: [propext, Quot.sound, power_data._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.power_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ power_data._native.native_decide.ax_1_1]
+'BCert.Single.subset_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Sixteen.blocks' depends on axioms: [propext, Quot.sound, blocks._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.incompatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ blocks._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.complete_list' depends on axioms: [propext,
+ Quot.sound,
+ complete_list._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.numbers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ numbers._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ support._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.listed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.maximal_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.two_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.Sixteen.supersets_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ blocks._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.supersets_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ blocks._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.after_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ blocks._native.native_decide.ax_1_1,
+ complete._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.all_seeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.every_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.first_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1]
+'BCert.Single.Sixteen.below_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ complete._native.native_decide.ax_1_1,
+ complete_list._native.native_decide.ax_1_1,
+ counts._native.native_decide.ax_1_1,
+ numbers._native.native_decide.ax_1_1,
+ pair_data._native.native_decide.ax_1_1,
+ power_data._native.native_decide.ax_1_1,
+ support._native.native_decide.ax_1_1]

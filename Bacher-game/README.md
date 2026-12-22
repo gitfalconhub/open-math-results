@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Every starting set in 1–16](frontier/sixteen.md)** · A starting set contained in 1–15 with even one choice always has infinitely many. At 16 the first two exceptions appear. Lean also checks the exact good supersets of each exception.
+
 **[The first scale with infinitely many additions](frontier/scales.md)** · For 12, 16 and 96 an extra progression appears. Each term can be added on its own. Some pairs of terms already fail.
 
 **[The complete list for 3, 4 and 24](frontier/joint.md)** · There are 92 ways to add two numbers and no way to add three. Of the 163 good sets containing these anchors, 104 cannot be enlarged by any positive integer.

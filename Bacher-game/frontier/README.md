@@ -8,6 +8,10 @@ These are partial results. Some concern good sets, others concern just the neces
 
 **[The first scale with infinitely many individual additions](scales.md).** For the triple 3, 4 and 24, doubling or tripling preserves the full catalog. Multiplying by four adds the entire progression 3, 1155, 2307, … . [StrideProof](StrideProof.lean) proves the finite calculation covers every index. [PhaseExact](PhaseExact.lean) and [PhaseCatalog](PhaseCatalog.lean) state the game results.
 
+## All starting sets through 16
+
+**[The first finite, nonempty lists of choices](sixteen.md).** Of the 116 nonempty good starting sets contained in 1–16, 106 have infinitely many individual additions and eight have none. The two remaining sets are 3, 12, 16 and 5, 12, 16. Each has two choices and the two cannot be combined. [SixteenAll](SixteenAll.lean) treats arbitrary starting sets in this interval. [TripleSupersets](TripleSupersets.lean) classifies the two exceptions without a bound on new elements.
+
 ## All supersets of the anchor triple
 
 **[Complete classification for 3, 4 and 24](joint.md).** The 70 individual additions give 92 pairs that work together. No three work at once. [The final theorems](JointFinal.lean) identify every good superset and every maximal one. [PackedSound](PackedSound.lean) proves the game checker sound without numerical assumptions. [JointPairTest](JointPairTest.lean), [JointTripleTest](JointTripleTest.lean) and [JointGraph](JointGraph.lean) use Lean’s native evaluator. The full pair check can run for many minutes.
