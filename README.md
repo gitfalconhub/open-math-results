@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, three possible forms](Bacher-game/frontier/gcd-patterns.md)** · Lean verifies a reduction applying to every candidate for the infinite-set question. A [second criterion](Bacher-game/frontier/prescribed.md) keeps any finite starting set. Infinite existence remains open.
+
 **[Bacher’s game, the first obstruction at 72](Bacher-game/frontier/first-block.md)** · Start with 1 and 2. Every eligible third number below 72 admits each larger even multiple individually. At 72 no larger multiple works. The [exact list](Bacher-game/frontier/Row12SeventyTwo.lean) still contains infinitely many other additions. [Restrictions for arbitrary good sets](Bacher-game/frontier/forbidden-differences.md) apply at every scale.
 
 **[Bacher’s game, uniform bounds](Bacher-game/frontier/dilations.md)** · A single calculation bounds the repeating test under every rescaling of a finite seed. For pairs of the form $p,6p$, [the optimal common period multiplier is 192](Bacher-game/frontier/period-families.md). If infinitely many numbers work individually, their [pair outcomes can realize any countable graph](Bacher-game/frontier/pair-universality.md).
