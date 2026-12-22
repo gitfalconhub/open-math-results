@@ -16,6 +16,10 @@ These are partial results. Some concern good sets, others concern just the neces
 
 [Exact rules and least periods](patterns.md) cover every positive candidate for every starting set in the range. The [Python lookup](lookup16.py) reads [the table](patterns.txt) and supports a common scale. Three new finite checks use `native_decide`.
 
+## Repeated scaled patterns
+
+[The prime-power condition](copies.md) applies to any pattern with an indicated ratio and a bound on the number of copies in its good supersets. [CopyTest](CopyTest.lean) reduces the necessary separate tests at each fixed scale to a finite period.
+
 ## All supersets of the anchor triple
 
 **[Complete classification for 3, 4 and 24](joint.md).** The 70 individual additions give 92 pairs that work together. No three work at once. [The final theorems](JointFinal.lean) identify every good superset and every maximal one. [PackedSound](PackedSound.lean) proves the game checker sound without numerical assumptions. [JointPairTest](JointPairTest.lean), [JointTripleTest](JointTripleTest.lean) and [JointGraph](JointGraph.lean) use Lean’s native evaluator. The full pair check can run for many minutes.

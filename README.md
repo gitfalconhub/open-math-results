@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Bacher’s game, repeated scaled patterns](Bacher-game/frontier/copies.md)** · A prime-power restriction on infinitely many copies, with a finite necessary test at each fixed scale.
+
 **[Bacher’s game, exact choices through 16](Bacher-game/frontier/patterns.md)** · Every starting set in the range, unrestricted individual additions and the sharp common period. Includes a Python lookup.
 
 **[Bacher’s game, all starting sets through 16](Bacher-game/frontier/sixteen.md)** · Among 116 nonempty good starting sets, 106 have infinitely many individual additions, eight have none, and two have exactly two choices.

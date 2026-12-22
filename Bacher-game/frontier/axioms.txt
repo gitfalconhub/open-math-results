@@ -1162,3 +1162,59 @@
  power_data._native.native_decide.ax_1_1,
  support._native.native_decide.ax_1_1,
  table._native.native_decide.ax_1_1]
+'BCert.Copies.stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.scales_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.infinite_of_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.finite_of_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.recurring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.rough_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.frequent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.prime_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.individual_of_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.individual_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.individual_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.one_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.stops72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.Copies.stops16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sixteen.complete._native.native_decide.ax_1_1,
+ Sixteen.counts._native.native_decide.ax_1_1]
+'BCert.Copies.stops24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Seventy.base_ok._native.native_decide.ax_1_1,
+ Seventy.early_ok._native.native_decide.ax_1_1,
+ Seventy.late_ok._native.native_decide.ax_1_1,
+ Seventy.tail_ok._native.native_decide.ax_1_1]
+'BCert.Copies.requires_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Copies.at72' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ table_valid._native.native_decide.ax_1_1,
+ BCert.Row12.segment._native.native_decide.ax_1_1✝]
+'BCert.Copies.at16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sixteen.complete._native.native_decide.ax_1_1,
+ Sixteen.counts._native.native_decide.ax_1_1]
+'BCert.Copies.at24' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Seventy.base_ok._native.native_decide.ax_1_1,
+ Seventy.early_ok._native.native_decide.ax_1_1,
+ Seventy.late_ok._native.native_decide.ax_1_1,
+ Seventy.tail_ok._native.native_decide.ax_1_1]
