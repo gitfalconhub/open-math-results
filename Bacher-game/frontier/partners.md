@@ -14,6 +14,8 @@ One example is **$q=22{,}469$**, so the last number is **89,876**. Lean proves [
 
 The six games use the same fourth number. The theorem tests each of the six sets separately. Even an infinite list passing the two-addition test would leave open games involving three or more additions. [The infinite-set question](https://lefttosolve.com/p/mo-401753) remains open.
 
+[Next result](variation.md) · Counting changes in a row bounds the number of different successful residues.
+
 ## The general result
 
 Let $k$ be a positive odd integer. Say that $q$ is a **late partner** of $k$ if all of the following hold.

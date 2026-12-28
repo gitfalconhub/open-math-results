@@ -1,0 +1,9 @@
+input rows 500 odd indices > 1 249
+odd primes 94
+primes with V >= W [3, 5, 7, 19, 31]
+primes with B >= A [3, 5, 7, 19, 31]
+prime interval 37 499 count 84
+min (W-V, prime) (4, 41)
+min (A-B, prime) (2, 47)
+largest V/p 20/107
+last (p,V,W,successes,A,B) (499, 43, 160, 135, 112, 17)
