@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Reading overlapping intervals](frontier/interval-bound.md)** · Lean proves the [locations of final drops](frontier/fixed-drops.md) persist in an earlier word and gives a sharper bound on changes. The four-pass test is exact for independent input fillings. The asymptotic rate remains open.
+
 **[An earlier word bounds the changes](frontier/run-bound.md)** · Lean bounds the final number of changes by the number of runs on a cut chosen by earlier rows. A [five-bit test](frontier/five-bits.md) gives a separate obstruction. The 30% rate is a finite observation.
 
 **[An exponential test on odd sites](frontier/rare-strings.md)** · Lean proves a sufficient condition using six ones at successive odd positions and [bounds changes using earlier rows](frontier/propagation.md). The large-prime hypothesis remains open.
