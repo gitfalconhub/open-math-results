@@ -1,0 +1,10 @@
+Failure x=4 c=12
+Failure x=4 c=13
+Failure x=4 c=14
+Failure x=4 c=15
+Failure x=4 c=16
+k=6 x=2,4,...,20 c=1,...,16
+States including empty slots: 17604482
+Subsets: 2400  Sets: 160  Full failures: 5
+Row 5 for 11<=s<=192: 1820  Discrepancies: 0
+Exploratory counts only. Small scales need not meet the theorem.

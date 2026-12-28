@@ -1,0 +1,4 @@
+(1, 2, 4, 8, 16) proper P 30 full P winning destinations []
+(1, 4, 8, 16, 32) proper P 30 full P winning destinations []
+(1, 6, 12, 24, 48) proper P 30 full P winning destinations []
+(1, 8, 16, 32, 64) proper P 30 full N winning destinations [(1, 8, 16, 32, 48)]

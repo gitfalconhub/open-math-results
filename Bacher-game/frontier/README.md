@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Good sets from even scales in Bacher’s game](even-chains.md)** · For each fixed power and all sufficiently large even scales, two four-element families allow every individual last multiplier up to that power. [Proof for every exponent](every-power.md) · [Why the fifth pile needs a separate test](five-pile-test.md)
+
 **[Three tests for building larger Bacher sets](new-directions.md)** · A good triple that fails at every scale when 1 is added, a necessary condition for failure of the two-addition construction, and a period divisor for all scalings of the good pairs through 82.
 
 The [scale criterion](magnify.md) and [progression theorem](progression.md), including its [alternating pattern test](strips.md), have proofs using only the standard axioms. The [rotation theorem](scaled-rotations.md) uses a general proof with the standard axioms and one additional native check for the finite list of pairs.

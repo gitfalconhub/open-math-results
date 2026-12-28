@@ -1,0 +1,6 @@
+k=4 x=2,4,...,40 c=1,...,16
+States including empty slots: 58174162
+Subsets: 4800  Sets: 320  Full failures: 0
+Full sets in linear range: 50  In union: 61
+Full positions for k=3,4 at 7<=s<=128: 4880  Linear: 684  Extra: 174  Union: 858
+Outside the theorem: 4022  Discrepancies in total: 0

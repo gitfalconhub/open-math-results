@@ -1,0 +1,2 @@
+k=3 count=179726 bad=0 highest_offset=39 at a=609 m=1289
+k=4 count=763899 bad=0 highest_offset=76 at a=2354 m=4848

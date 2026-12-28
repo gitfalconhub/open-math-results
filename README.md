@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Good sets from even scales in Bacher’s game](Bacher-game/frontier/even-chains.md)** · For each fixed power and all sufficiently large even scales, two four-element families allow every individual last multiplier up to that power. [Proof for every exponent](Bacher-game/frontier/every-power.md) · [Why the fifth pile needs a separate test](Bacher-game/frontier/five-pile-test.md)
+
 **[Three tests for building larger Bacher sets](Bacher-game/frontier/new-directions.md)** · A good triple that fails at every scale when 1 is added, a necessary condition for failure of the two-addition construction, and a period divisor for all scalings of the good pairs through 82.
 
 **[When the full period divisor is forced](Bacher-game/frontier/full-period.md)** · A condition for starting sets of any size, plus an independent calculation for all 1,685 good pairs through 82.

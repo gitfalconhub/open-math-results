@@ -1,0 +1,9 @@
+'BCert.Chain.threeSuccesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ tested._native.native_decide.ax_1_1]
+'BCert.Chain.firstProper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Chain.firstFailure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ tested._native.native_decide.ax_1_1]

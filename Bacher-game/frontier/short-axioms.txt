@@ -1,0 +1,23 @@
+'_private.work.«bacher-reset».releaseR.«Bacher-game».frontier.ShortOffsets.0.BCert.Chain.band_sound' depends on axioms: [propext,
+ Quot.sound]
+'_private.work.«bacher-reset».releaseR.«Bacher-game».frontier.ShortOffsets.0.BCert.Chain.short_data' depends on axioms: [short_data._native.native_decide.ax_1_1]
+'BCert.Chain.short_offsets' depends on axioms: [propext, Quot.sound, short_data._native.native_decide.ax_1_1]
+'BCert.Chain.checkedShort' depends on axioms: [propext,
+ Quot.sound,
+ BCert.Chain.short_data._native.native_decide.ax_1_1✝]
+'BCert.Chain.ratioFour_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BCert.Chain.short_data._native.native_decide.ax_1_1✝]
+'BCert.Chain.liftThreeFour_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BCert.Chain.short_data._native.native_decide.ax_1_1✝]
+'BCert.Chain.three_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BCert.Chain.short_data._native.native_decide.ax_1_1✝]
+'BCert.Chain.four_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ BCert.Chain.short_data._native.native_decide.ax_1_1✝]
