@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[An unlimited last multiplier in Bacher’s game](unlimited.md)** · For each multiple of six from 12 through 144, the sets $\{d,dx,4dx,8cdx\}$ are good for every positive $c$ and $d$, with $x$ the chosen multiple. A sufficient test reduces the proof to two or three finite positions per scale. Each choice of $c$ gives a separate set. The infinite-set question remains open.
+
 **[Good sets from even scales in Bacher’s game](even-chains.md)** · For each fixed power and all sufficiently large even scales, two four-element families allow every individual last multiplier up to that power. [Proof for every exponent](every-power.md) · [Why the fifth pile needs a separate test](five-pile-test.md)
 
 **[Three tests for building larger Bacher sets](new-directions.md)** · A good triple that fails at every scale when 1 is added, a necessary condition for failure of the two-addition construction, and a period divisor for all scalings of the good pairs through 82.
