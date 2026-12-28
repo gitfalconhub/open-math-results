@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[An earlier word bounds the changes](frontier/run-bound.md)** · Lean bounds the final number of changes by the number of runs on a cut chosen by earlier rows. A [five-bit test](frontier/five-bits.md) gives a separate obstruction. The 30% rate is a finite observation.
+
 **[An exponential test on odd sites](frontier/rare-strings.md)** · Lean proves a sufficient condition using six ones at successive odd positions and [bounds changes using earlier rows](frontier/propagation.md). The large-prime hypothesis remains open.
 
 **[Narrow strips and a two-column test](frontier/narrow-strips.md)** · Lean proves two sufficient tests for infinite pair compatibility. Both read a small part of the preceding row. Includes the direct legal-move comparison through row 1760.
