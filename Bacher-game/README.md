@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[One long constant stretch in Bacher’s game](frontier/prime-power-runs.md)** · Lean proves a sufficient condition on selected prime-power rows and a [local bound on the number of changes](frontier/window-cost.md). The required growth of constant stretches remains open.
+
 **[Two opposite ends in Bacher’s game](frontier/twin-ends.md)** · Lean reduces an infinite pair-compatibility question to ruling out one pattern of five ordinary positions on certain progressions. The exclusion itself remains open.
 
 **[Earlier repetition in Bacher’s game](frontier/earlier-rows.md)** · With heaps 1, 2, 72 and a varying fourth heap, the answers repeat every 144 starting at 982. The general proof also gives an exact formula for changes within a row. The frequency bound remains open.
