@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Narrow strips and a two-column test](narrow-strips.md)** · Lean proves two sufficient tests for infinite pair compatibility. Both read a small part of the preceding row. Includes the direct legal-move comparison through row 1760.
+
 **[A conditional lower bound approaching one third](third.md)** · If no infinite family of pairwise compatible additions exists, selected prime powers would require nearly one change in three in every sufficiently long interval. Lean checks the proof for any fixed target fraction below one third.
 
 **[Predicting changes from the preceding row alone](history.md)** · A finite slice of an earlier row certifies an upper bound before the target row is evaluated. Includes a Lean proof and a separate direct check through row 1760.
