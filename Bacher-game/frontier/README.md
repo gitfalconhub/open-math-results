@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Two opposite ends in Bacher’s game](twin-ends.md)** · Lean reduces an infinite pair-compatibility question to ruling out one pattern of five ordinary positions on certain progressions. The exclusion itself remains open.
+
 **[Earlier repetition in Bacher’s game](earlier-rows.md)** · With heaps 1, 2, 72 and a varying fourth heap, the answers repeat every 144 starting at 982. The general proof also gives an exact formula for changes within a row. The frequency bound remains open.
 
 **[Shared partners in Bacher’s game](partners.md)** · Six choices for the third number admit the same arbitrarily large prime partners. A general theorem reduces an infinite sequence of compatible pairs to arbitrarily long runs of finite tests. The infinite-set question remains open.
