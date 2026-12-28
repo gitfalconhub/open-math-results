@@ -1,5 +1,9 @@
 # Partial results on three mathematics problems
 
+**[A conditional lower bound approaching one third](Bacher-game/frontier/third.md)** · If no infinite family of pairwise compatible additions exists, selected prime powers would require nearly one change in three in every sufficiently long interval. Lean checks the proof for any fixed target fraction below one third.
+
+**[Predicting changes from the preceding row alone](Bacher-game/frontier/history.md)** · A finite slice of an earlier row certifies an upper bound before the target row is evaluated. Includes a Lean proof and a separate direct check through row 1760.
+
 **[Almost one quarter of the edges](Bacher-game/frontier/quarter.md)** · The earlier one-in-22 test improves to any fixed fraction below one quarter. The Lean theorem is conditional on the failure of infinite pair compatibility.
 
 **[Bounding changes from the preceding row](Bacher-game/frontier/selector.md)** · Lean proves a bound using one earlier window and one binary sequence from the preceding row. It includes only one extra change for the endpoints, independent of the distance between windows.
