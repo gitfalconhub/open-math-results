@@ -4,6 +4,12 @@
 
 These are partial results. Some concern good sets, others concern just the necessary tests on pairs. None decides infinite existence.
 
+## Extending a set from either end
+
+**[Three tests for building larger Bacher sets](new-directions.md)** · A good triple that fails at every scale when 1 is added, a necessary condition for failure of the two-addition construction, and a period divisor for all scalings of the good pairs through 82.
+
+The [scale criterion](magnify.md) and [progression theorem](progression.md), including its [alternating pattern test](strips.md), have proofs using only the standard axioms. The [rotation theorem](scaled-rotations.md) uses a general proof with the standard axioms and one additional native check for the finite list of pairs.
+
 ## When new residue classes appear
 
 **[The first scale with infinitely many individual additions](scales.md).** For the triple 3, 4 and 24, doubling or tripling preserves the full catalog. Multiplying by four adds the entire progression 3, 1155, 2307, … . [StrideProof](StrideProof.lean) proves the finite calculation covers every index. [PhaseExact](PhaseExact.lean) and [PhaseCatalog](PhaseCatalog.lean) state the game results.

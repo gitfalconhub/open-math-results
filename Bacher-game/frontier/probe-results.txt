@@ -1,0 +1,8 @@
+Agreed on 78680 bits in 280 rows
+SHA-256 d04f04969bfa14b30654722ea204ff7d7c93a9f406f5f60e6346a07051c32c8c
+Factorizations D*k through 280: 1630
+Exact reversals at k > 1: 42
+Largest k with exact reversal: 7
+Cases with k >= 6: [(12, 7), (22, 7), (36, 6)]
+Largest strip width at odd k > 1: 3
+Cases of width at least 2 as (width, D, k): [(2, 25, 9), (3, 9, 15), (3, 23, 9)]

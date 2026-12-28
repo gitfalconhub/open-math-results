@@ -1,0 +1,62 @@
+BCert.Single.tripled_tail {L : Set Pos} {s : List ℕ} {M p a x : ℕ} (law : IsPSet L) (pos : ∀ b ∈ s, 0 < b) (mem : a ∈ s)
+  (step : ∀ y ≥ M, Single.Extends s (y + p) ↔ Single.Extends s y) (miss : ¬2 * s.toFinset.lcm id ∣ p) (big : M ≤ x)
+  (hit : Single.Extends s x) (t : ℕ) : PairWindow.pair (3 * a) (3 * x + t * (2 * s.toFinset.lcm id)) ∈ L
+BCert.Single.rotate_at_scale {L : Set Pos} {a d p R t x z : ℕ} (law : IsPSet L) (pd : 0 < d) (pa : 0 < a) (px : 0 < x)
+  (pz : 0 < z) (da : a ∣ R) (pr : 0 < R) (bound : 2 * (d * R) ∣ 3 * p)
+  (hits : ∀ (i : ℕ), PairWindow.pair (d * a) (d * z + p * i) ∈ L) (same : z ≡ x [MOD 2 * R])
+  (bad : PairWindow.pair (3 * a) (3 * x + t * (2 * R)) ∉ L) : 2 * (d * R) ∣ p
+BCert.Single.scale_period_of_rotation {L : Set Pos} {a d p R t x : ℕ} {s : List ℕ} (law : IsPSet L) (pd : 0 < d)
+  (nd : s.Nodup) (positive : ∀ b ∈ s, 0 < b) (mem : a ∈ s) (pr : 0 < R) (upper : ∀ b ∈ s, b ∣ R)
+  (least : ∀ (q : ℕ), (∀ b ∈ s, b ∣ q) → R ∣ q) (px : 0 < x)
+  (many : ∀ (M : ℕ), ∃ z > M, Single.Extends s z ∧ z ≡ x [MOD 2 * R])
+  (bad : PairWindow.pair (3 * a) (3 * x + t * (2 * R)) ∉ L)
+  (step :
+    ∃ M,
+      ∀ y ≥ M, Single.Extends (List.map (fun x => d * x) s) (y + p) ↔ Single.Extends (List.map (fun x => d * x) s) y) :
+  2 * (d * R) ∣ p
+PairWindow.shortValue_ok {L : Set PairWindow.Pos} {a b : ℕ} (law : PairWindow.IsPSet L) (pa : 0 < a) (pb : 0 < b) :
+  PairWindow.pair a b ∈ L ↔ PairWindow.shortValue a b = true
+BCert.LocalWindow.rotationTrial_ok {old b : Book} {h B d p x : ℕ} {z : LocalWindow.Build.Hint} (hb : valid old B = true)
+  (ok : LocalWindow.check old b h = true) (pos : 0 < z.small) (lt : z.small < z.big)
+  (trial : LocalWindow.rotationTrial old b z x = true) (pd : 0 < d)
+  (step : ∃ M, ∀ y ≥ M, Single.Extends [d * z.big, d * z.small] (y + p) ↔ Single.Extends [d * z.big, d * z.small] y) :
+  (2 * (d * z.big)).lcm (2 * (d * z.small)) ∣ p
+BCert.LocalWindow.rotationBook_ok {old b : Book} {h B width k m d p : ℕ} {plan : List LocalWindow.Build.Hint}
+  (hb : valid old B = true) (ok : LocalWindow.check old b h = true)
+  (book : LocalWindow.rotationBook old b h width plan = true) (pm : 0 < m) (lt : m < k) (le : k ≤ h)
+  (good : Good (members [k, m])) (pd : 0 < d)
+  (step : ∃ M, ∀ y ≥ M, Single.Extends [d * k, d * m] (y + p) ↔ Single.Extends [d * k, d * m] y) :
+  (2 * (d * k)).lcm (2 * (d * m)) ∣ p
+BCert.LocalWindow.rotation_data :
+  ∃ old b,
+    valid old 0 = true ∧
+      LocalWindow.check old b 82 = true ∧ LocalWindow.rotationBook old b 82 75 LocalWindow.plans = true
+BCert.Single.pair_scaled_full {m k p d : ℕ} (pm : 0 < m) (lt : m < k) (le : k ≤ 82) (good : Good (members [k, m]))
+  (pd : 0 < d) (step : ∃ M, ∀ y ≥ M, Single.Extends [d * k, d * m] (y + p) ↔ Single.Extends [d * k, d * m] y) :
+  (2 * (d * k)).lcm (2 * (d * m)) ∣ p
+BCert.Single.pair_full {m k p : ℕ} (pm : 0 < m) (lt : m < k) (le : k ≤ 82) (good : Good (members [k, m]))
+  (step : ∃ M, ∀ y ≥ M, Single.Extends [k, m] (y + p) ↔ Single.Extends [k, m] y) : (2 * k).lcm (2 * m) ∣ p
+BCert.Single.pair_reduced_full {m k p : ℕ} (pm : 0 < m) (lt : m < k) (le : k / k.gcd m ≤ 82)
+  (good : Good (members [k, m])) (step : ∃ M, ∀ y ≥ M, Single.Extends [k, m] (y + p) ↔ Single.Extends [k, m] y) :
+  (2 * k).lcm (2 * m) ∣ p
+'BCert.Single.tripled_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.rotate_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.Single.scale_period_of_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWindow.shortValue_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.rotationTrial_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.rotationBook_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BCert.LocalWindow.rotation_data' depends on axioms: [propext,
+ Quot.sound,
+ LocalWindow.rotation_data._native.native_decide.ax_1_1]
+'BCert.Single.pair_scaled_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LocalWindow.rotation_data._native.native_decide.ax_1_1]
+'BCert.Single.pair_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LocalWindow.rotation_data._native.native_decide.ax_1_1]
+'BCert.Single.pair_reduced_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LocalWindow.rotation_data._native.native_decide.ax_1_1]

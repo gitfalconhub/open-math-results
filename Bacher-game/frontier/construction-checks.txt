@@ -1,0 +1,6 @@
+Checked the original 7 tests and all 15 tests per scale x = 1,...,20.
+Successful scales: 2, 4. Checked the stated winning move at 6,8,...,20.
+
+Primitive good pairs 1047 Good pairs 1685
+Original witnesses 949 Later witnesses 98 Largest offset 74
+Largest offset cases [(29, 15, 1516, (1590, 15, 2)), (42, 25, 328, (402, 42, 1))]

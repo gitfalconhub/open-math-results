@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Three tests for building larger Bacher sets](Bacher-game/frontier/new-directions.md)** · A good triple that fails at every scale when 1 is added, a necessary condition for failure of the two-addition construction, and a period divisor for all scalings of the good pairs through 82.
+
 **[When the full period divisor is forced](Bacher-game/frontier/full-period.md)** · A condition for starting sets of any size, plus an independent calculation for all 1,685 good pairs through 82.
 
 **[A restriction on all extension periods](Bacher-game/frontier/factor.md)** · For any finite starting set with infinitely many choices, twice every starting number divides three times any eventual period.

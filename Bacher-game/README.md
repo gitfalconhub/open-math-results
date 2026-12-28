@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Three tests for building larger Bacher sets](frontier/new-directions.md)** · A good triple that fails at every scale when 1 is added, a necessary condition for failure of the two-addition construction, and a period divisor for all scalings of the good pairs through 82.
+
 **[A stronger period constraint](frontier/full-period.md)** · Each possible loss of a factor of three forces a restriction on every sufficiently large addition.
 
 **[Periods for any number of starting piles](frontier/factor.md)** · A general divisibility test and a sharper conclusion for two residue classes, with credit to Ho2ru for the pair obstruction.
