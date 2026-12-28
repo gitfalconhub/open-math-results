@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Earlier repetition in Bacher’s game](frontier/earlier-rows.md)** · With heaps 1, 2, 72 and a varying fourth heap, the answers repeat every 144 starting at 982. The general proof also gives an exact formula for changes within a row. The frequency bound remains open.
+
 **[Shared partners in Bacher’s game](frontier/partners.md)** · Six choices for the third number admit the same arbitrarily large prime partners. A general theorem reduces an infinite sequence of compatible pairs to arbitrarily long runs of finite tests. The infinite-set question remains open.
 
 **[An unlimited last multiplier in Bacher’s game](frontier/unlimited.md)** · For each multiple of six from 12 through 144, the sets $\{d,dx,4dx,8cdx\}$ are good for every positive $c$ and $d$, with $x$ the chosen multiple. A sufficient test reduces the proof to two or three finite positions per scale. Each choice of $c$ gives a separate set. The infinite-set question remains open.
