@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[How often Bacher’s answers would have to change](frontier/frequency.md)** · Lean proves a conditional lower bound of one change per 22 edges on long intervals in selected prime-power rows. Finding an interval below this threshold on suitable powers would suffice for the pair question.
+
 **[One long constant stretch in Bacher’s game](frontier/prime-power-runs.md)** · Lean proves a sufficient condition on selected prime-power rows and a [local bound on the number of changes](frontier/window-cost.md). The required growth of constant stretches remains open.
 
 **[Two opposite ends in Bacher’s game](frontier/twin-ends.md)** · Lean reduces an infinite pair-compatibility question to ruling out one pattern of five ordinary positions on certain progressions. The exclusion itself remains open.
