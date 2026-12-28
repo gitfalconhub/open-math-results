@@ -80,6 +80,8 @@ In particular, a bound $V_p\le(1/3-\varepsilon)p$ for some fixed $\varepsilon>0$
 
 There is a separate written shortcut that only examines neighboring pairs. Let $A_k$ count adjacent pairs of marks in the original row. Let $B_k$ count starts $1\le r<k-1$ where $F_k(r)=1-(r\bmod 2)$ and $F_k(r+1)=r\bmod 2$. Each adjacent pair of marks either contributes to $B_k$ or contains a discrepancy. A discrepancy touches at most two pairs. So $A_k\le B_k+2h$. The same lemma with two shifts gives $A_p/p\to 1/4$. An eventual upper bound on $B_p/p$ strictly below $1/4$ by a fixed margin would also suffice. This local estimate has not been proved for the game.
 
+[Following the moves that cause a change](interruptions.md) gives necessary conditions on both types of neighboring pairs.
+
 ## Reproduction and evidence
 
 [Replay the Lean files](README.md#verification-and-replay) and compare the [axiom report](variation-axioms.txt). All eleven reported statements use only standard Lean axioms. The prime limit, local shortcut and numerical observations are separate from the Lean proof.

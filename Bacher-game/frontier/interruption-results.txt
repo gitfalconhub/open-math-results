@@ -1,0 +1,18 @@
+indices from 3 through 127 sites 8000 edges 7875
+first (k, r, left time, left mask, right time, right mask) {'odd mixed': (10, 2, 0, 0, 3, 4), 'even previous': (11, 1, 1, 0, 2, 1)}
+strict differing-parity rises with time >= 2, even and odd [231, 261]
+descents with left time >= 2, wide even, mask 5 examples 1147 178 [(116, 34, 29, 5, 28, 2)]
+odd primes 30
+primes with no edge witness [3, 7]
+primes with candidate count >= adjacent marks [3, 5, 7, 11, 19, 31, 47]
+primes >= 37 with 4*candidate count >= k [47]
+selected (p, A, B, candidate count, uncovered marked edges)
+19 2 7 7 1
+31 2 6 6 1
+37 7 1 5 7
+41 9 4 6 8
+47 8 6 13 6
+59 16 5 9 14
+101 23 7 19 18
+107 32 11 16 28
+127 20 5 10 20
