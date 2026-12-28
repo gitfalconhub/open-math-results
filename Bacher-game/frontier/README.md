@@ -6,6 +6,10 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Almost one quarter of the edges](quarter.md)** · The earlier one-in-22 test improves to any fixed fraction below one quarter. The Lean theorem is conditional on the failure of infinite pair compatibility.
+
+**[Bounding changes from the preceding row](selector.md)** · Lean proves a bound using one earlier window and one binary sequence from the preceding row. It includes only one extra change for the endpoints, independent of the distance between windows.
+
 **[How often Bacher’s answers would have to change](frequency.md)** · Lean proves a conditional lower bound of one change per 22 edges on long intervals in selected prime-power rows. Finding an interval below this threshold on suitable powers would suffice for the pair question.
 
 **[One long constant stretch in Bacher’s game](prime-power-runs.md)** · Lean proves a sufficient condition on selected prime-power rows and a [local bound on the number of changes](window-cost.md). The required growth of constant stretches remains open.
