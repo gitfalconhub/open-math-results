@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[At most two extra changes when 3 divides k](frontier/opening-bound.md)** · For k ≥ 12, Lean bounds the final increase by disjoint 001 triples. When 3 divides k, the last step can fill at most one interval, so any window gains at most two changes.
+
 **[An earlier guaranteed period](frontier/earlier-phase.md)** · Lean proves [agreement on the last 2⌊k/3⌋ answers](frontier/suffix-transfer.md) at an earlier reading. Across the full string, drops come from distinct edges of two explicit inputs. The limiting rate remains open.
 
 **[Reading overlapping intervals](frontier/interval-bound.md)** · Lean proves the [locations of final drops](frontier/fixed-drops.md) persist in an earlier word and gives a sharper bound on changes. The four-pass test is exact for independent input fillings. The asymptotic rate remains open.
