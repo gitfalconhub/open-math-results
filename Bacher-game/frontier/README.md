@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[An interval with an earlier reading](moving-time.md)** · For k = 3q or 3q+1, every final answer from k−2q+4 to k−q−7 is already fixed at q−1. An older row can certify an even earlier reading. Includes Lean proofs and a direct test through k = 960.
+
 **[One reading earlier on the last two thirds](suffix-copy.md)** · In rows k = 3q+1, the final change count on any interval from site q+2 onward exceeds the earlier count at q−1 by at most one. Includes a Lean proof and tests for the two-addition family.
 
 **[Two changes that must stay in place](retained-changes.md)** · A Lean proof links the initial triangle to changes that must persist from the earlier reading q−1 under failure of the two-addition family.
