@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Four new starts in 18 sites](frontier/packing.md)** · Lean lowers the last-update allowance to a leading coefficient of 4/27 and gives a necessary 18 percent test on the earlier word.
+
 **[Two earlier words bound the changes](frontier/fast-rates.md)** · A signed bound for every interval, an exact maximum under the run rules and a count of good fourth heaps.
 
 **[Changes and good fourth heaps](frontier/five-marks.md)** · A finite guarantee, tests in the opposite direction and a bound on how far apart the required rows can be if the two-addition family fails.
