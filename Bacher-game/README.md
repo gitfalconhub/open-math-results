@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Two necessary changes on aligned rows](frontier/two-creations.md)** · Two disjoint triples must be created after the first reading if the pair target fails. A separate interval bound counts each source location at most twice.
+
 **[Exact changes on the equal-heap boundary](frontier/equal-heaps.md)** · For heaps 1, 2, x, x there are exactly four changes per aligned eight steps from x = 8, with a sharp bound on every interval. The off-diagonal problem remains open.
 
 **[The last update in every residue class](frontier/common-bound.md)** · For k ≥ 12 the final increase in variation is at most 4 + 2⌊k/12⌋. A stronger bound uses earlier rows. Variation before this update remains open.
