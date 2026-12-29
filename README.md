@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Two short tests and eleven thirtieths](Bacher-game/frontier/eleven-thirtieths.md)** · Under the failure hypothesis, both 20-edge intervals from sites 51 and 71 require eight changes. Prove 44 per 120 edges and check upper estimates on 628 rows.
+
 **[Seven twentieths on prescribed intervals](Bacher-game/frontier/seven-twentieths.md)** · If the pair family fails, certain rows must change at least 42 times per 120 edges from site 51. Control the loss at arbitrary offsets and [compare changes in two rows](Bacher-game/frontier/cross-lag.md).
 
 **[One third from the earlier reading](Bacher-game/frontier/one-third.md)** · If the pair family fails, some rows change at least 40 times per 120 edges from site 27. Prove this at every reading from the earlier time and connect it to both upper estimates.
