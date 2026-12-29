@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[A quarter test before the final update](quarter-test.md)** · Lean proves that failure of the two-addition family requires earlier variation approaching 25/99 on selected prime powers.
+
 **[Four new starts in 18 sites](packing.md)** · Lean lowers the last-update allowance to a leading coefficient of 4/27 and gives a necessary 18 percent test on the earlier word.
 
 **[Two earlier words bound the changes](fast-rates.md)** · A signed bound for every interval, an exact maximum under the run rules and a count of good fourth heaps.
