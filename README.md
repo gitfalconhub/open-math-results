@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Seven twentieths on prescribed intervals](Bacher-game/frontier/seven-twentieths.md)** · If the pair family fails, certain rows must change at least 42 times per 120 edges from site 51. Control the loss at arbitrary offsets and [compare changes in two rows](Bacher-game/frontier/cross-lag.md).
+
 **[One third from the earlier reading](Bacher-game/frontier/one-third.md)** · If the pair family fails, some rows change at least 40 times per 120 edges from site 27. Prove this at every reading from the earlier time and connect it to both upper estimates.
 
 **[Upper bounds from adjoining intervals](Bacher-game/frontier/overlap.md)** · Hide the starting answers and propagate at most three outputs per input word. Longer histories and larger intervals refine the estimate. The proof covers every ordinary interval and every positive reading.
