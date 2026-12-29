@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Two earlier words bound the changes](fast-rates.md)** · A signed bound for every interval, an exact maximum under the run rules and a count of good fourth heaps.
+
 **[Changes and good fourth heaps](five-marks.md)** · A finite guarantee, tests in the opposite direction and a bound on how far apart the required rows can be if the two-addition family fails.
 
 **[Counting changes with different starting times](time-paths.md)** · Signed bounds using just the preceding row, a two-pass computation, and a proof for partitions. In a finite check the two-score test stays below 30% from 63 through 612.
