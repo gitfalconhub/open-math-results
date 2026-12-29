@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Counting changes using equal and opposite answers](single-labels.md)** · A one-bit recurrence gives an upper bound from the preceding row. Prove the best count from disjoint conflicts and compare two calculations through row 1,760.
+
 **[Two short tests and eleven thirtieths](eleven-thirtieths.md)** · Under the failure hypothesis, both 20-edge intervals from sites 51 and 71 require eight changes. Prove 44 per 120 edges and check upper estimates on 628 rows.
 
 **[Seven twentieths on prescribed intervals](seven-twentieths.md)** · If the pair family fails, certain rows must change at least 42 times per 120 edges from site 51. Control the loss at arbitrary offsets and [compare changes in two rows](cross-lag.md).
