@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Counting changes with different starting times](time-paths.md)** · Signed bounds using just the preceding row, a two-pass computation, and a proof for partitions. In a finite check the two-score test stays below 30% from 63 through 612.
+
 **[Distinct positions for new drops](drop-keys.md)** · Two bounds on changes, a six-site exclusion at the second reading and three necessary losing positions. The numerical 30% threshold for large rows remains open.
 
 **[Directed changes through all updates](directed-changes.md)** · Two signed bounds on every interval and a test using only rises and falls of projected words. A separate legal-move check covers rows through 416.
