@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Three tenths at the earlier reading](Bacher-game/frontier/extra-edges.md)** · If the infinite pair family fails, some rows have 34 retained changes per 120 edges and at least 36 changes at every reading from one step before the final updates.
+
 **[Simultaneous variation constraints](Bacher-game/frontier/classes.md)** · The no-family hypothesis restricts many rows at once. Count wrong marked answers, including shared factors, and derive a near-one-third rate per sampled edge along selected prime powers in almost all progression classes.
 
 **[Two prescribed centers and a 4/15 bound](Bacher-game/frontier/six-rows.md)** · If the pair family fails, selected prime powers retain at least 32 of every 120 edges in a prescribed stretch starting at 29. The earlier bound gave 30.
