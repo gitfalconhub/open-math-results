@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[When changes share an earlier position](Bacher-game/frontier/shared-positions.md)** · Count overlaps across several rows exactly. A separate upper bound from one earlier stretch and the preceding row is below one quarter for 43 ≤ k ≤ 960. Its asymptotic rate remains open.
+
 **[Counting changes along diagonals](Bacher-game/frontier/diagonal-count.md)** · Bound the final variation from one earlier reading and the preceding row. The explicit test at time ⌈k/7⌉ passes for every k from 35 through 960. Its extension to unbounded rows remains open.
 
 **[An interval with an earlier reading](Bacher-game/frontier/moving-time.md)** · For k = 3q or 3q+1, every final answer from k−2q+4 to k−q−7 is already fixed at q−1. An older row can certify an even earlier reading. Includes Lean proofs and a direct test through k = 960.
