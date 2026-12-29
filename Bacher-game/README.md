@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Distinct positions for new drops](frontier/drop-keys.md)** · Two bounds on changes, a six-site exclusion at the second reading and three necessary losing positions. The numerical 30% threshold for large rows remains open.
+
 **[Directed changes through all updates](frontier/directed-changes.md)** · Two signed bounds on every interval and a test using only rises and falls of projected words. A separate legal-move check covers rows through 416.
 
 **[Two necessary changes on aligned rows](frontier/two-creations.md)** · Two disjoint triples must be created after the first reading if the pair target fails. A separate interval bound counts each source location at most twice.
