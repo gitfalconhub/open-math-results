@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Bounding changes from the mixed rows](open-intervals.md)** · An interval bound using a single earlier stretch of the mixed target row. Lean also verifies a case where the second preceding row is essential. The growth rate remains open.
+
 **[When changes share an earlier position](shared-positions.md)** · Count overlaps across several rows exactly. A separate upper bound from one earlier stretch and the preceding row is below one quarter for 43 ≤ k ≤ 960. Its asymptotic rate remains open.
 
 **[Counting changes along diagonals](diagonal-count.md)** · Bound the final variation from one earlier reading and the preceding row. The explicit test at time ⌈k/7⌉ passes for every k from 35 through 960. Its extension to unbounded rows remains open.
