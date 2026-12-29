@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Two changes that must stay in place](retained-changes.md)** · A Lean proof links the initial triangle to changes that must persist from the earlier reading q−1 under failure of the two-addition family.
+
 **[A nine-bit test](nine-bits.md)** · Lean forces one of three earlier words on selected prime rows under failure of the two-addition family. A version for arbitrary widths gives six changes per eight edges.
 
 **[A quarter test before the final update](quarter-test.md)** · Lean proves that failure of the two-addition family requires earlier variation approaching 25/99 on selected prime powers.
