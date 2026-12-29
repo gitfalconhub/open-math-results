@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Directed changes through all updates](frontier/directed-changes.md)** · Two signed bounds on every interval and a test using only rises and falls of projected words. A separate legal-move check covers rows through 416.
+
 **[Two necessary changes on aligned rows](frontier/two-creations.md)** · Two disjoint triples must be created after the first reading if the pair target fails. A separate interval bound counts each source location at most twice.
 
 **[Exact changes on the equal-heap boundary](frontier/equal-heaps.md)** · For heaps 1, 2, x, x there are exactly four changes per aligned eight steps from x = 8, with a sharp bound on every interval. The off-diagonal problem remains open.
