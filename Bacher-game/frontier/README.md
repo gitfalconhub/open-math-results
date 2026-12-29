@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[Two prescribed centers and a 4/15 bound](six-rows.md)** · If the pair family fails, selected prime powers retain at least 32 of every 120 edges in a prescribed stretch starting at 29. The earlier bound gave 30.
+
 **[Counting changes in a chosen interval](interval-traces.md)** · A two-sided estimate and a certificate for individual edges. In a separate legal-move test the refined upper count is exact for every 5 ≤ k ≤ 960. The infinite case remains open.
 
 **[Tracing each change through earlier readings](rise-paths.md)** · A signed count with no splitting or merging. One test needs only the preceding row. Another stays below one quarter of the available changes for every 35 ≤ k ≤ 960. Growth for unbounded rows is open.
