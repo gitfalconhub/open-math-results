@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[An isolated drop and three earlier rows](isolated-drop.md)** · For multiples of three a failed test certifies no change. For k = 3q + 1 ≥ 16, Lean bounds the increase on every interval by 2 + 2⌊(k+2)/12⌋ and gives sharper bounds using earlier answers.
+
 **[At most two extra changes when 3 divides k](opening-bound.md)** · For k ≥ 12, Lean bounds the final increase by disjoint 001 triples. When 3 divides k, the last step can fill at most one interval, so any window gains at most two changes.
 
 **[An earlier guaranteed period](earlier-phase.md)** · Lean proves [agreement on the last 2⌊k/3⌋ answers](suffix-transfer.md) at an earlier reading. Across the full string, drops come from distinct edges of two explicit inputs. The limiting rate remains open.
