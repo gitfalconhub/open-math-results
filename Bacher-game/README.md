@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[One reading earlier on the last two thirds](frontier/suffix-copy.md)** · In rows k = 3q+1, the final change count on any interval from site q+2 onward exceeds the earlier count at q−1 by at most one. Includes a Lean proof and tests for the two-addition family.
+
 **[Two changes that must stay in place](frontier/retained-changes.md)** · A Lean proof links the initial triangle to changes that must persist from the earlier reading q−1 under failure of the two-addition family.
 
 **[A nine-bit test](frontier/nine-bits.md)** · Lean forces one of three earlier words on selected prime rows under failure of the two-addition family. A version for arbitrary widths gives six changes per eight edges.
