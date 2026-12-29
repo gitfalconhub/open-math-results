@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Simultaneous variation constraints](Bacher-game/frontier/classes.md)** · The no-family hypothesis restricts many rows at once. Count wrong marked answers, including shared factors, and derive a near-one-third rate per sampled edge along selected prime powers in almost all progression classes.
+
 **[Two prescribed centers and a 4/15 bound](Bacher-game/frontier/six-rows.md)** · If the pair family fails, selected prime powers retain at least 32 of every 120 edges in a prescribed stretch starting at 29. The earlier bound gave 30.
 
 **[Counting changes in a chosen interval](Bacher-game/frontier/interval-traces.md)** · A two-sided estimate and a certificate for individual edges. In a separate legal-move test the refined upper count is exact for every 5 ≤ k ≤ 960. The infinite case remains open.
