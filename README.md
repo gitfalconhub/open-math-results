@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[A nine-bit test](Bacher-game/frontier/nine-bits.md)** · Lean forces one of three earlier words on selected prime rows under failure of the two-addition family. A version for arbitrary widths gives six changes per eight edges.
+
 **[A quarter test before the final update](Bacher-game/frontier/quarter-test.md)** · Lean proves that failure of the two-addition family requires earlier variation approaching 25/99 on selected prime powers.
 
 **[Four new starts in 18 sites](Bacher-game/frontier/packing.md)** · Lean lowers the last-update allowance to a leading coefficient of 4/27 and gives a necessary 18 percent test on the earlier word.
