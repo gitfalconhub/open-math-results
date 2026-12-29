@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[An earlier guaranteed period](frontier/earlier-phase.md)** · Lean proves [agreement on the last 2⌊k/3⌋ answers](frontier/suffix-transfer.md) at an earlier reading. Across the full string, drops come from distinct edges of two explicit inputs. The limiting rate remains open.
+
 **[Reading overlapping intervals](frontier/interval-bound.md)** · Lean proves the [locations of final drops](frontier/fixed-drops.md) persist in an earlier word and gives a sharper bound on changes. The four-pass test is exact for independent input fillings. The asymptotic rate remains open.
 
 **[An earlier word bounds the changes](frontier/run-bound.md)** · Lean bounds the final number of changes by the number of runs on a cut chosen by earlier rows. A [five-bit test](frontier/five-bits.md) gives a separate obstruction. The 30% rate is a finite observation.

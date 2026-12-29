@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[An earlier guaranteed period](earlier-phase.md)** · Lean proves [agreement on the last 2⌊k/3⌋ answers](suffix-transfer.md) at an earlier reading. Across the full string, drops come from distinct edges of two explicit inputs. The limiting rate remains open.
+
 **[Reading overlapping intervals](interval-bound.md)** · Lean proves the [locations of final drops](fixed-drops.md) persist in an earlier word and gives a sharper bound on changes. The four-pass test is exact for independent input fillings. The asymptotic rate remains open.
 
 **[An earlier word bounds the changes](run-bound.md)** · Lean bounds the final number of changes by the number of runs on a cut chosen by earlier rows. A [five-bit test](five-bits.md) gives a separate obstruction. The 30% rate is a finite observation.

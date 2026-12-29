@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[An earlier guaranteed period](Bacher-game/frontier/earlier-phase.md)** · Lean proves [agreement on the last 2⌊k/3⌋ answers](Bacher-game/frontier/suffix-transfer.md) at an earlier reading. Across the full string, drops come from distinct edges of two explicit inputs. The limiting rate remains open.
+
 **[Reading overlapping intervals](Bacher-game/frontier/interval-bound.md)** · Lean proves the [locations of final drops](Bacher-game/frontier/fixed-drops.md) persist in an earlier word and gives a sharper bound on changes. The four-pass test is exact for independent input fillings. The asymptotic rate remains open.
 
 **[An earlier word bounds the changes](Bacher-game/frontier/run-bound.md)** · Lean bounds the final number of changes by the number of runs on a cut chosen by earlier rows. A [five-bit test](Bacher-game/frontier/five-bits.md) gives a separate obstruction. The 30% rate is a finite observation.
