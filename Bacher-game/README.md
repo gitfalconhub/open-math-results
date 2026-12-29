@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Counting changes in a chosen interval](frontier/interval-traces.md)** · A two-sided estimate and a certificate for individual edges. In a separate legal-move test the refined upper count is exact for every 5 ≤ k ≤ 960. The infinite case remains open.
+
 **[Tracing each change through earlier readings](frontier/rise-paths.md)** · A signed count with no splitting or merging. One test needs only the preceding row. Another stays below one quarter of the available changes for every 35 ≤ k ≤ 960. Growth for unbounded rows is open.
 
 **[Bounding changes from the mixed rows](frontier/open-intervals.md)** · An interval bound using a single earlier stretch of the mixed target row. Lean also verifies a case where the second preceding row is essential. The growth rate remains open.
