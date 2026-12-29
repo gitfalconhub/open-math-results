@@ -6,6 +6,8 @@ These are partial results. Some concern good sets, others concern just the neces
 
 ## Extending a set from either end
 
+**[One third from the earlier reading](one-third.md)** · If the pair family fails, some rows change at least 40 times per 120 edges from site 27. Prove this at every reading from the earlier time and connect it to both upper estimates.
+
 **[Upper bounds from adjoining intervals](overlap.md)** · Hide the starting answers and propagate at most three outputs per input word. Longer histories and larger intervals refine the estimate. The proof covers every ordinary interval and every positive reading.
 
 **[Three tenths at the earlier reading](extra-edges.md)** · If the infinite pair family fails, some rows have 34 retained changes per 120 edges and at least 36 changes at every reading from one step before the final updates.
