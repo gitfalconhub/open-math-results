@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[Upper bounds from adjoining intervals](Bacher-game/frontier/overlap.md)** · Hide the starting answers and propagate at most three outputs per input word. Longer histories and larger intervals refine the estimate. The proof covers every ordinary interval and every positive reading.
+
 **[Three tenths at the earlier reading](Bacher-game/frontier/extra-edges.md)** · If the infinite pair family fails, some rows have 34 retained changes per 120 edges and at least 36 changes at every reading from one step before the final updates.
 
 **[Simultaneous variation constraints](Bacher-game/frontier/classes.md)** · The no-family hypothesis restricts many rows at once. Count wrong marked answers, including shared factors, and derive a near-one-third rate per sampled edge along selected prime powers in almost all progression classes.
