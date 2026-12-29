@@ -1,5 +1,7 @@
 # Roland Bacher’s subtraction game
 
+**[Tracing each change through earlier readings](frontier/rise-paths.md)** · A signed count with no splitting or merging. One test needs only the preceding row. Another stays below one quarter of the available changes for every 35 ≤ k ≤ 960. Growth for unbounded rows is open.
+
 **[Bounding changes from the mixed rows](frontier/open-intervals.md)** · An interval bound using a single earlier stretch of the mixed target row. Lean also verifies a case where the second preceding row is essential. The growth rate remains open.
 
 **[When changes share an earlier position](frontier/shared-positions.md)** · Count overlaps across several rows exactly. A separate upper bound from one earlier stretch and the preceding row is below one quarter for 43 ≤ k ≤ 960. Its asymptotic rate remains open.
