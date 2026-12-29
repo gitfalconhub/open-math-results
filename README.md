@@ -1,5 +1,7 @@
 # Partial results on three mathematics problems
 
+**[The last update in every residue class](Bacher-game/frontier/common-bound.md)** · For k ≥ 12 the final increase in variation is at most 4 + 2⌊k/12⌋. A stronger bound uses earlier rows. Variation before this update remains open.
+
 **[An isolated drop and three earlier rows](Bacher-game/frontier/isolated-drop.md)** · For multiples of three a failed test certifies no change. For k = 3q + 1 ≥ 16, Lean bounds the increase on every interval by 2 + 2⌊(k+2)/12⌋ and gives sharper bounds using earlier answers.
 
 **[At most two extra changes when 3 divides k](Bacher-game/frontier/opening-bound.md)** · For k ≥ 12, Lean bounds the final increase by disjoint 001 triples. When 3 divides k, the last step can fill at most one interval, so any window gains at most two changes.
